@@ -32,6 +32,7 @@ Willison's position on autonomous coding agents is notably more skeptical than o
 ## Timeline
 
 - **2026-04-15**: First encountered in [[self-improving-coding-agents]] — cited for testing philosophy
+- **2026-04-15**: Updated from [[the-70-percent-problem]], [[agentic-engineering]], [[parallel-agent-limit]] — cited as skeptic of autonomous agents, proposed "vibe engineering" term (rejected by Osmani), reported cognitive exhaustion from parallel agent use
 
 ## Contradictions With Other Wiki Sources
 
@@ -46,4 +47,7 @@ Willison's position on autonomous coding agents is notably more skeptical than o
 ## Sources
 
 - [[self-improving-coding-agents]] — cited for testing philosophy and "lead by example" approach
+- [[the-70-percent-problem]] — referenced in context of AI coding limits
+- [[agentic-engineering]] — proposed "vibe engineering" as alternative terminology
+- [[parallel-agent-limit]] — reported exhaustion from running four agents in parallel
 - Web search (2026-04-15) — enriched with positions on autonomy, vibe coding, and LLM maximalism from his blog

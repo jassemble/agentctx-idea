@@ -35,7 +35,12 @@ Over dozens of iterations, the agent's effectiveness increases as it stops repea
 - [[continuous-coding-loop]] — the loop where compound learning happens
 - [[agents-md-pattern]] — the mechanism for storing compounded knowledge
 - [[memory-persistence]] — infrastructure enabling compound learning
+- [[factory-model]] — the Retro step that compounds learning
+- [[quality-gates]] — AGENTS.md compound learning as a quality gate
 
 ## Sources
 
 - [[self-improving-coding-agents]] — primary source, frames this as the core philosophy of autonomous agent development
+- [[code-agent-orchestra]] — AGENTS.md as compound learning mechanism across agent sessions; REFLECTION.md proposals
+- [[claude-code-swarms]] — Compound Engineering Plugin's /compound workflow formalizes compound learning
+- [[stop-using-init-for-agents-md]] — AGENTS.md as "living list of codebase smells you haven't fixed yet" — compound learning as diagnostic

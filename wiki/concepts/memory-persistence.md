@@ -31,6 +31,12 @@ Four channels of memory between iterations (from Ryan Carson's Ralph loop):
 
 **Important:** Whatever persistence mechanism is used, it only helps if it's injected into the prompt in future runs. Verify that context files are actually loaded into the agent's prompt template.
 
+## Contradictions & Debates
+
+- More persistent memory is not always better — [[context-bloat]] shows that accumulated memory can degrade performance if not pruned.
+- [[stop-using-init-for-agents-md]] demonstrates that auto-generated memory (LLM-written AGENTS.md) can hurt performance by adding redundant context.
+- The four channels may not be sufficient for complex, multi-repo workflows where agents need cross-project memory.
+
 ## Related Concepts
 
 - [[agents-md-pattern]] — the semantic memory channel

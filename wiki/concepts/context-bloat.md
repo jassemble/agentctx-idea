@@ -28,11 +28,22 @@ As AGENTS.md and progress.txt accumulate hundreds of lines over many iterations,
 
 **Key insight:** The model already has general knowledge from training. Don't feed it documentation for React, common libraries, etc. Only include project-specific details that the model couldn't know from its training data.
 
+## Contradictions & Debates
+
+- The optimal context size is unclear — too little context causes the agent to miss project conventions, too much degrades performance. [[stop-using-init-for-agents-md]] shows the balance is empirically measurable but hard to get right.
+- [[claude-code-swarms]] argues context bloat is best solved architecturally (multiple agents with focused context) rather than by pruning a single agent's context.
+- Model improvements may shift the threshold — what causes bloat today may be fine in future models.
+
 ## Related Concepts
 
 - [[agents-md-pattern]] — the file that grows and causes bloat
 - [[memory-persistence]] — the trade-off between memory and context size
+- [[pink-elephant-problem]] — anchoring bias from irrelevant content in bloated context
+- [[token-economics]] — the documentation-level equivalent
+- [[curse-of-instructions]] — more context degrades adherence
 
 ## Sources
 
 - [[self-improving-coding-agents]] — primary source, section on context optimization
+- [[claude-code-swarms]] — "LLMs perform worse as context expands" — not just token limits but attention degradation
+- [[stop-using-init-for-agents-md]] — empirical data: redundant AGENTS.md content adds 20%+ token cost

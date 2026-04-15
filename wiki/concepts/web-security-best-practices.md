@@ -62,6 +62,12 @@ Web security best practices encompass HTTPS enforcement, Content Security Policy
 
 Security best practices are another instance of [[machine-verifiable-criteria]]: "is HSTS header present?" "are there mixed content URLs?" "does `npm audit` find vulnerabilities?" — all boolean checks. The skill provides both the criteria and the fix, making it composable with autonomous agent workflows.
 
+## Contradictions & Debates
+
+- Lighthouse security audits catch common issues but miss business-logic vulnerabilities (auth bypass, privilege escalation, data leakage). Automated checks are necessary but not sufficient.
+- CSP policies can break existing functionality — the skill's guidance to use nonces over `unsafe-inline` requires code changes that may be non-trivial in legacy apps.
+- The [[seventy-percent-problem]] applies here: automated security checks handle the common 70%, but the remaining 30% (business logic, threat modeling, penetration testing) requires human expertise.
+
 ## Related Concepts
 
 - [[machine-verifiable-criteria]] — security checks are mechanically verifiable

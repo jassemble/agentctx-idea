@@ -42,7 +42,7 @@ Osmani's O'Reilly AI CodeCon talk writeup covers the full landscape of multi-age
 - [[geoffrey-huntley]] → `wiki/entities/geoffrey-huntley.md`
 - [[ryan-carson]] → `wiki/entities/ryan-carson.md`
 - [[simon-willison]] → `wiki/entities/simon-willison.md`
-- [[conductor-tool]] → `wiki/entities/conductor-tool.md`
+- Conductor (Melty Labs) — referenced as a Tier 2 local orchestrator tool; no separate entity page
 
 ## Concepts
 

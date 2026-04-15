@@ -40,7 +40,8 @@ The pipeline creates PRs, not direct merges — preserving human oversight as th
 
 - [[continuous-coding-loop]] — Phase 3 is the continuous coding loop
 - [[machine-verifiable-criteria]] — the Tasks Skill's core innovation
-- [[compound-learning]] — named after this repo's philosophy
+- [[compound-learning]] — named after this project's philosophy
+- [[compound-product]] — the open-source project that implements this pipeline
 - [[task-explosion-pattern]] — the technique used in Phase 2
 
 ## Sources

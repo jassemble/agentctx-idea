@@ -30,12 +30,24 @@ Key techniques:
 
 The [[curse-of-instructions]] is the primary motivation: as more instructions or data pile into the prompt, the model's adherence to each one drops significantly. GPT-4 and Claude both struggle when asked to satisfy many requirements simultaneously.
 
+## Contradictions & Debates
+
+- [[stop-using-init-for-agents-md]] shows that intuition about what context agents need is often wrong — what seems obviously useful to humans may be noise to the model (Arize AI's optimizer found different optimal instructions).
+- The ACE framework ([[ace-framework]]) validates dynamic context over static, but production implementations of adaptive context loading are still rare.
+- There's tension between "start fresh each session" and the compound learning value of accumulated context — the right balance depends on task type.
+
 ## Related Concepts
 
 - [[context-bloat]] — context engineering is the solution to context bloat
 - [[curse-of-instructions]] — why modular context matters
 - [[machine-verifiable-criteria]] — each loaded context should have verifiable criteria
+- [[ace-framework]] — research validation that dynamic context outperforms static by 12.3%
+- [[agents-md-hierarchy]] — the practical architecture for selective context loading
+- [[agentic-engine-optimization]] — context engineering applied to documentation
+- [[token-economics]] — the quantitative constraint that makes context engineering necessary
 
 ## Sources
 
 - [[spec-writing-for-ai-agents]] — detailed section on context engineering and management
+- [[stop-using-init-for-agents-md]] — empirical evidence for context engineering via ACE framework and AGENTS.md research
+- [[agentic-engine-optimization]] — AEO as context engineering for documentation

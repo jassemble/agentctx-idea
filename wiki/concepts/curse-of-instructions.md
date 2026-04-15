@@ -47,7 +47,7 @@ LLMs use attention mechanisms where each token attends to every other token. As 
 
 - [[context-engineering]] — the solution to instruction overload
 - [[context-bloat]] — related symptom: too much information degrades performance
-- [[spec-driving-development]] — decomposes complex requirements to avoid instruction overload
+- [[spec-driven-development]] — decomposes complex requirements to avoid instruction overload
 - [[task-explosion-pattern]] — small tasks naturally limit active instructions
 - [[machine-verifiable-criteria]] — replaces prose instructions with boolean checks
 - [[three-tier-boundaries]] — categorizes constraints for easier parsing

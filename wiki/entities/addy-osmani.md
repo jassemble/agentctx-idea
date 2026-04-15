@@ -21,6 +21,7 @@ Addy Osmani is a developer advocate and engineer at Google, known for his work o
 
 - **2026-01-31**: First encountered in [[self-improving-coding-agents]] — authored comprehensive guide to autonomous coding agent loops
 - **2026-04-15**: Updated from [[web-quality-skills-repo]] — confirmed as creator of web-quality-skills Agent Skills collection
+- **2026-04-15**: Updated from 7 new sources — authored [[the-70-percent-problem]] (2024-12-05), [[agentic-engineering]] (2026-02-04), [[agentic-engine-optimization]] (2026-04-11), [[parallel-agent-limit]] (2026-04-07), [[code-agent-orchestra]] (2026-03-26), [[stop-using-init-for-agents-md]] (2026-02-23), [[claude-code-swarms]] (2026-02-05). Proposed "agentic engineering" as terminology, introduced AEO, documented cognitive costs of parallel agents, cataloged multi-agent orchestration patterns
 
 ## Related Concepts
 

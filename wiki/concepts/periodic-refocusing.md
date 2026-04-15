@@ -24,6 +24,12 @@ Long-running loops can drift over time — small misunderstandings compound and 
 
 Carson's team notes needing "periodic fresh starts to combat drift and tunnel vision" in very long agent runs. This is analogous to how a human developer might step back after working on a feature for a while to re-examine whether they're still building the right thing.
 
+## Contradictions & Debates
+
+- Refocusing has a cost — it resets context, potentially losing nuanced understanding built up over the session. The [[continuous-coding-loop]] avoids this by resetting every iteration, but that's a more extreme approach.
+- There's no clear guidance on when to refocus vs. push through — it's a judgment call that depends on the agent's observed drift and the task's complexity.
+- [[cognitive-load-of-parallel-agents]] suggests that human operators also need periodic refocusing when managing multiple agent threads.
+
 ## Related Concepts
 
 - [[continuous-coding-loop]] — the loop being refocused

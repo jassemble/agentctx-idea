@@ -68,3 +68,8 @@ This debate maps to concrete design questions:
 - [[self-improving-coding-agents]] — presents autonomous loops as production-ready with PR review gates
 - [[compound-product-repo]] — implements the autonomy-with-gates pattern concretely
 - [[spec-writing-for-ai-agents]] — frames autonomy through spec-gated development, not open-ended delegation
+- [[agentic-engineering]] — formalizes the disciplined end of the spectrum; testing is the key differentiator from vibe coding
+- [[the-70-percent-problem]] — vibe coding hits the 70% wall; agentic engineering bridges the 30% gap
+- [[parallel-agent-limit]] — human cognitive limits constrain how much oversight is practically possible
+- [[code-agent-orchestra]] — quality gates (plan approval, hooks, compound learning) as the practical resolution
+- [[claude-code-swarms]] — delegate mode as a mechanism to enforce oversight over the lead agent

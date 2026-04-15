@@ -30,6 +30,12 @@ The four phases:
 
 This gated workflow prevents what [[simon-willison]] calls "house of cards code" — fragile AI outputs that collapse under scrutiny. The spec is committed to version control and tracked like code.
 
+## Contradictions & Debates
+
+- The four-phase gated process adds upfront cost — [[agentic-engineering]] argues this cost is repaid in output quality, but [[vibe-coding]] practitioners argue the overhead kills iteration speed for prototyping.
+- [[the-70-percent-problem]] raises the question: can specs bridge the 30% gap, or does the final 30% require engineering judgment that can't be specified?
+- The [[compound-pipeline]] follows a similar Analysis → Planning → Execution structure but is task-focused rather than spec-focused. Whether they're complementary or competing approaches is unresolved.
+
 ## Related Concepts
 
 - [[compound-pipeline]] — similar three-phase architecture, but at the task execution level

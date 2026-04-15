@@ -8,6 +8,13 @@
 - [[compound-product-repo]] — Open-source three-phase autonomous coding pipeline (Carson, 2026-01-15)
 - [[web-quality-skills-repo]] — Agent Skills collection for web quality optimization (Osmani, 2026-04-15)
 - [[spec-writing-for-ai-agents]] — Five-principle framework for writing specs for AI coding agents (Osmani, 2026-01-19)
+- [[the-70-percent-problem]] — Field guide to AI-assisted coding's fundamental limitation and the knowledge paradox (Osmani, 2024-12-05)
+- [[agentic-engineering]] — Proposes "agentic engineering" as the professional term for disciplined agent-assisted development (Osmani, 2026-02-04)
+- [[agentic-engine-optimization]] — AEO: documentation optimization for AI coding agents, six-layer stack (Osmani, 2026-04-11)
+- [[parallel-agent-limit]] — Human cognitive costs of running multiple AI agents in parallel (Osmani, 2026-04-07)
+- [[code-agent-orchestra]] — Comprehensive multi-agent orchestration patterns from O'Reilly AI CodeCon (Osmani, 2026-03-26)
+- [[stop-using-init-for-agents-md]] — Research showing auto-generated AGENTS.md hurts performance (Osmani, 2026-02-23)
+- [[claude-code-swarms]] — Agent teams feature launch, subagents vs. teams comparison (Osmani, 2026-02-05)
 
 ## Concepts
 
@@ -34,19 +41,49 @@
 - [[spec-driven-development]] — Four-phase gated workflow: Specify -> Plan -> Tasks -> Implement
 - [[curse-of-instructions]] — LLM adherence drops as instruction count grows
 - [[three-tier-boundaries]] — Always/Ask/Never constraint system for AI agents
+- [[knowledge-paradox]] — AI helps experienced developers more than beginners
+- [[seventy-percent-problem]] — Non-engineers hit a wall at ~70% completion with AI coding
+- [[demo-quality-trap]] — Impressive AI demos that collapse under real-world use
+- [[agentic-engineering]] — Disciplined agent-assisted development with human oversight (vs. vibe coding)
+- [[vibe-coding]] — Prompt-accept-don't-review style of AI programming
+- [[skill-atrophy]] — Risk of losing engineering fundamentals by over-relying on AI
+- [[agentic-engine-optimization]] — Documentation optimization for AI consumers (AEO), six-layer stack
+- [[llms-txt]] — Sitemap for AI agents, analogous to sitemap.xml for search crawlers
+- [[token-economics]] — Token count as first-class documentation metric
+- [[cognitive-load-of-parallel-agents]] — Three-fold human cost: context switching, judgment calls, trust calibration
+- [[ambient-anxiety-tax]] — Background vigilance cost of running multiple agents in parallel
+- [[comprehension-debt]] — Knowledge gap when agents generate faster than humans understand
+- [[conductor-to-orchestrator-shift]] — From single synchronous agent to multi-agent async coordination
+- [[subagent-pattern]] — Simplest multi-agent pattern: focused delegation with manual coordination
+- [[agent-teams]] — Claude Code's true parallel execution with shared task list and peer messaging
+- [[orchestration-tiers]] — Three-tier tool landscape: in-process, local orchestrators, cloud async
+- [[quality-gates]] — Plan approval, hooks, and AGENTS.md compound learning as verification
+- [[factory-model]] — Six-step production line: Plan → Spawn → Monitor → Verify → Integrate → Retro
+- [[verification-bottleneck]] — Verification is the bottleneck, not generation
+- [[pink-elephant-problem]] — Anchoring bias from irrelevant content in AGENTS.md
+- [[ace-framework]] — Agentic Context Engineering: dynamic context outperforms static by 12.3%
+- [[agents-md-hierarchy]] — Three-layer AGENTS.md architecture: protocol + persona files + maintenance subagent
 
 ## Entities
 
-- [[addy-osmani]] — Article author, developer advocate at Google, creator of web-quality-skills
+- [[addy-osmani]] — Article author, developer advocate at Google, proposed "agentic engineering" and AEO terminology
+- [[andrej-karpathy]] — Coined "vibe coding," suggested "agentic engineering," "English as programming language"
 - [[ryan-carson]] — Creator of the Ralph loop, builder-in-residence, Compound Product author
 - [[geoffrey-huntley]] — Popularized the Ralph Wiggum technique naming, Ralph pattern originator
 - [[eric-ma]] — Real-time AGENTS.md feedback and MCP server
-- [[simon-willison]] — "Lead by example" testing philosophy, skeptical of full autonomy
+- [[simon-willison]] — "Lead by example" testing philosophy, skeptical of full autonomy, proposed "vibe engineering"
 - [[cursor]] — AI code editor, experimented with hundreds of concurrent agents
 - [[wilson-lin]] — Cursor engineer, described planner-worker swarm model
 - [[kieran-klaassen]] — Compound Engineering methodology originator
 - [[agent-skills-spec]] — Specification for portable, trigger-activated agent skill files
 - [[baptiste-studer]] — Developer known for "Vague prompts mean wrong results" principle
+- [[steve-yegge]] — Outlined eight levels of AI-assisted coding evolution
+- [[lenny-rachitsky]] — Podcaster, hosted Willison conversation on cognitive costs of parallel agents
+- [[cisco-devnet]] — Early AGENTS.md adopter, 193K-token API doc case study
+- [[lulla-et-al]] — ICSE JAWs 2026 research: human-authored AGENTS.md reduces runtime 28.64%
+- [[eth-zurich-study]] — Gloaguen et al.: LLM-generated context files reduce success ~3%, increase cost 20%+
+- [[arize-ai]] — Automated prompt optimization: +5.19% accuracy cross-repo, +10.87% in-repo
+- [[compound-engineering-plugin]] — Every's Claude Code plugin for plan → work → review → compound cycle
 
 ## Questions / Analyses
 
@@ -58,5 +95,5 @@
 
 ## Overview & Synthesis
 
-- [[overview]] — Current state of the wiki (4 sources, 10 entities, 23 concepts)
-- [[synthesis]] — Evolving thesis: compound learning, machine-verifiability, agent skills as compound knowledge infrastructure, spec-gated development
+- [[overview]] — Current state of the wiki (11 sources, 18 entities, 38+ concepts)
+- [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding

@@ -34,14 +34,19 @@ Many AI coding tools (Claude Code, Cursor, Amp) automatically include AGENTS.md 
 
 ## Contradictions & Debates
 
-- Context cloat is the main concern — as AGENTS.md grows, injecting all of it for every task can reduce performance. The mitigation is periodic summarization, archiving obsolete info, and task-specific retrieval over the full file.
+- Context bloat is the main concern — as AGENTS.md grows, injecting all of it for every task can reduce performance. The mitigation is periodic summarization, archiving obsolete info, and task-specific retrieval over the full file.
 
 ## Related Concepts
 
 - [[memory-persistence]] — one of four memory channels
 - [[context-bloat]] — the challenge of AGENTS.md growth
 - [[compound-learning]] — discovered patterns make future improvements easier
+- [[agents-md-hierarchy]] — the proposed three-layer architecture (protocol + persona files + maintenance subagent)
+- [[pink-elephant-problem]] — the anchoring bias from irrelevant AGENTS.md content
 
 ## Sources
 
 - [[self-improving-coding-agents]] — primary source, describes the pattern extensively
+- [[stop-using-init-for-agents-md]] — research showing auto-generated AGENTS.md hurts performance; introduces [[agents-md-hierarchy]] and [[pink-elephant-problem]]
+- [[agentic-engine-optimization]] — positions AGENTS.md as the codebase-level analog of llms.txt (docs-level entry point for agents)
+- [[code-agent-orchestra]] — AGENTS.md as a quality gate mechanism for compound learning across agent sessions
