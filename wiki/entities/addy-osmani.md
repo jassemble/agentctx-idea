@@ -1,0 +1,34 @@
+---
+title: "Addy Osmani"
+type: person
+created: 2026-04-15
+updated: 2026-04-15
+tags:
+  - "author"
+  - "ai"
+---
+
+# Addy Osmani
+
+**Type**: person
+**First mentioned in**: [[self-improving-coding-agents]]
+
+## Overview
+
+Addy Osmani is a developer advocate and engineer at Google, known for his work on web performance and developer tooling. He writes extensively about web technologies, agentic engineering, and AI development patterns. His blog covers topics ranging from front-end performance optimization to the emerging landscape of autonomous coding agents. He is also the creator of the web-quality-skills repository, which encodes Lighthouse audit knowledge into Agent Skills following the Agent Skills specification.
+
+## Timeline
+
+- **2026-01-31**: First encountered in [[self-improving-coding-agents]] — authored comprehensive guide to autonomous coding agent loops
+- **2026-04-15**: Updated from [[web-quality-skills-repo]] — confirmed as creator of web-quality-skills Agent Skills collection
+
+## Related Concepts
+
+- [[agents-md-pattern]] — Osmani's article details this pattern; his web-quality-skills repo is a concrete implementation
+- [[core-web-vitals]] — domain expertise encoded in the skills
+- [[agent-skills-pattern]] — the specification format used in the repo
+
+## Sources
+
+- [[self-improving-coding-agents]] — author
+- [[web-quality-skills-repo]] — creator

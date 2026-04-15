@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "ff0cf8377f32bc61",
+    "type": "split",
+    "children": [
+      {
+        "id": "8a1df795aa428c71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3ae8e133d484f9d7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4dc327918334e88b",
+    "type": "split",
+    "children": [
+      {
+        "id": "dc5496677c905ad0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5bde92262eadd9f9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "74945eba25814ebf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cb5caa386ff4218b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "39555cf7887876af",
+    "type": "split",
+    "children": [
+      {
+        "id": "51a13d08ea91042f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a8d03800bd0a21e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "7f57d66dc3bbfa2a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "2718638382da5bae",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7094f62b4c7b11f0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ba10a44d9ba36863",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Clippings/Stop Using init for AGENTS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Stop Using init for AGENTS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5bde92262eadd9f9",
+  "lastOpenFiles": [
+    "wiki/concepts/token-economics.md",
+    "wiki/concepts/llms-txt.md",
+    "wiki/concepts/agentic-engine-optimization.md",
+    "wiki/concepts/skill-atrophy.md",
+    "wiki/concepts/vibe-coding.md",
+    "wiki/concepts/agentic-engineering.md",
+    "wiki/concepts/demo-quality-trap.md",
+    "wiki/concepts/seventy-percent-problem.md",
+    "wiki/concepts/knowledge-paradox.md",
+    "wiki/entities/compound-engineering-plugin.md",
+    "wiki/entities/arize-ai.md",
+    "wiki/entities/eth-zurich-study.md",
+    "wiki/entities/lulla-et-al.md",
+    "wiki/entities/cisco-devnet.md",
+    "wiki/entities/lenny-rachitsky.md",
+    "wiki/entities/steve-yegge.md",
+    "wiki/entities/andrej-karpathy.md",
+    "wiki/sources/claude-code-swarms.md",
+    "wiki/sources/stop-using-init-for-agents-md.md",
+    "wiki/sources/code-agent-orchestra.md",
+    "wiki/sources/parallel-agent-limit.md",
+    "wiki/sources/agentic-engine-optimization.md",
+    "wiki/sources/agentic-engineering.md",
+    "wiki/sources/the-70-percent-problem.md",
+    "raw/articles/Claude Code Swarms.md",
+    "raw/articles/Stop Using init for AGENTS.md",
+    "raw/repos/web-quality-skills/skills/web-quality-audit/scripts/analyze.sh",
+    "raw/repos/web-quality-skills/skills/web-quality-audit/scripts",
+    "raw/repos/web-quality-skills/skills/core-web-vitals/references",
+    "raw/repos/web-quality-skills/skills/accessibility/references",
+    "raw/repos/web-quality-skills/skills/web-quality-audit",
+    "raw/repos/web-quality-skills/skills/seo",
+    "raw/repos/web-quality-skills/skills/performance",
+    "raw/repos/web-quality-skills/skills/core-web-vitals",
+    "raw/repos/web-quality-skills/skills/best-practices",
+    "raw/repos/web-quality-skills/skills/accessibility"
+  ]
+}
