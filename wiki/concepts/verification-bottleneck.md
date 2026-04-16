@@ -41,6 +41,7 @@ The practical consequence: human review isn't optional overhead — it's the saf
 - [[qa-validation-loops]] — the testing foundation
 - [[cognitive-load-of-parallel-agents]] — the human side of the bottleneck
 - [[autonomous-vs-oversight]] — oversight exists because of this bottleneck
+- [[skill-pattern-reviewer]] — Reviewer pattern automates verification via modular rubrics
 
 ## Sources
 

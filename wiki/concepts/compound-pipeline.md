@@ -43,6 +43,11 @@ The pipeline creates PRs, not direct merges — preserving human oversight as th
 - [[compound-learning]] — named after this project's philosophy
 - [[compound-product]] — the open-source project that implements this pipeline
 - [[task-explosion-pattern]] — the technique used in Phase 2
+- [[self-clarification-pattern]] — the PRD Skill's 5-question framework used in Phase 2
+- [[agent-browser-testing]] — UI verification used in Phase 3 for frontend tasks
+- [[compound-config-pattern]] — configuration that parameterizes the pipeline
+- [[multi-provider-llm-fallback]] — provider abstraction used in Phase 1 analysis
+- [[skill-pattern-pipeline]] — the named design pattern for encoding pipelines in SKILL.md files
 
 ## Sources
 

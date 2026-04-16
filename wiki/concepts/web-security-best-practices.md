@@ -62,6 +62,39 @@ Web security best practices encompass HTTPS enforcement, Content Security Policy
 
 Security best practices are another instance of [[machine-verifiable-criteria]]: "is HSTS header present?" "are there mixed content URLs?" "does `npm audit` find vulnerabilities?" — all boolean checks. The skill provides both the criteria and the fix, making it composable with autonomous agent workflows.
 
+### Prototype Pollution
+
+Prototype pollution occurs when user-controlled input is recursively merged into objects, allowing an attacker to inject properties like `__proto__` or `constructor.prototype` that propagate to all objects. Dangerous patterns include `Object.assign(target, userInput)` and `_.merge(target, userInput)` — both will blindly copy polluted keys. The safe alternative is to deep-clone through serialization: `JSON.parse(JSON.stringify(userInput))`, which strips non-serializable properties (including prototype chains) and produces a plain data object. This is a mechanical check an agent can flag whenever it encounters `Object.assign` or recursive merge with an untrusted source argument.
+
+### Secure Cookie Attributes
+
+Cookies that carry session tokens or auth state must always set three attributes:
+- **`Secure`** — cookie is only sent over HTTPS, preventing interception on plain HTTP.
+- **`HttpOnly`** — cookie is inaccessible to client-side JavaScript (`document.cookie`), mitigating XSS-based token theft.
+- **`SameSite=Strict`** — cookie is never sent on cross-site requests, which defends against CSRF.
+
+The canonical server-side header is: `Set-Cookie: session=abc123; Secure; HttpOnly; SameSite=Strict; Path=/`. Setting cookies via client-side `document.cookie` without these flags is an audit failure.
+
+### Error Boundary Patterns
+
+In React, rendering errors inside a component tree will unmount the entire tree unless caught by an error boundary. The pattern uses two lifecycle hooks:
+- `static getDerivedStateFromError(error)` — returns new state (e.g., `{ hasError: true }`) so the next render can show a fallback UI.
+- `componentDidCatch(error, info)` — side-effect hook for logging the error and component stack trace to an error tracking service.
+
+Outside React, global error handlers serve the same purpose:
+- `window.addEventListener('error', ...)` catches uncaught synchronous errors.
+- `window.addEventListener('unhandledrejection', ...)` catches unhandled promise rejections.
+
+Together these ensure no error goes silently unobserved in production.
+
+### Memory Leak Prevention with AbortController
+
+Traditional cleanup requires keeping a reference to every handler and calling `removeEventListener` manually — error-prone and verbose. `AbortController` provides a single-signal cleanup pattern: pass `{ signal: controller.signal }` as the options argument to `addEventListener`, then call `controller.abort()` to remove all listeners registered with that signal at once. This is particularly valuable in React `useEffect` cleanup functions and in components that register multiple global listeners (resize, scroll, network events). A single `abort()` call replaces N individual `removeEventListener` calls, eliminating a common class of memory leaks.
+
+### Event Listener Passive Flag for Scroll Performance
+
+Touch and wheel event listeners block scrolling by default because the browser must wait to see if the handler calls `preventDefault()`. Adding `{ passive: true }` to `addEventListener` tells the browser the handler will never cancel the event, allowing it to start scrolling immediately without waiting for JavaScript execution. This directly improves scroll responsiveness and reduces input latency (relevant to [[core-web-vitals]] INP metric). If a handler genuinely needs `preventDefault()`, it must explicitly opt out with `{ passive: false }`.
+
 ## Contradictions & Debates
 
 - Lighthouse security audits catch common issues but miss business-logic vulnerabilities (auth bypass, privilege escalation, data leakage). Automated checks are necessary but not sufficient.

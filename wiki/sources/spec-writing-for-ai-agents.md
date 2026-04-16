@@ -1,11 +1,8 @@
 ---
 title: "How to Write a Good Spec for AI Agents"
-source: "https://addyo.substack.com/p/how-to-write-a-good-spec-for-ai-agents"
-author:
-  - "[[addy-osmani]]"
-published: 2026-01-19
-ingested: 2026-04-15
 type: article
+created: 2026-04-15
+updated: 2026-04-15
 tags:
   - "spec-writing"
   - "ai-agents"

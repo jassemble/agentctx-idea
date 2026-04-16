@@ -11,7 +11,7 @@ tags:
 
 # Cursor
 
-**Type**: institution / product
+**Type**: product
 **First mentioned in**: [[self-improving-coding-agents]]
 
 ## Overview

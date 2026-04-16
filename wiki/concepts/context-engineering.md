@@ -45,6 +45,7 @@ The [[curse-of-instructions]] is the primary motivation: as more instructions or
 - [[agents-md-hierarchy]] — the practical architecture for selective context loading
 - [[agentic-engine-optimization]] — context engineering applied to documentation
 - [[token-economics]] — the quantitative constraint that makes context engineering necessary
+- [[skill-pattern-tool-wrapper]] — Tool Wrapper pattern is context engineering applied to skill files
 
 ## Sources
 

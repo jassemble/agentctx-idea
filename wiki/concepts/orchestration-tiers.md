@@ -40,6 +40,7 @@ Most developers in 2026 use all three tiers: Tier 1 for interactive work, Tier 2
 - [[subagent-pattern]] — Tier 1 implementation
 - [[agent-teams]] — Tier 1+ implementation
 - [[verification-bottleneck]] — the challenge that scales with tier level
+- [[multi-provider-llm-fallback]] — provider abstraction enabling tool-agnostic orchestration
 
 ## Sources
 

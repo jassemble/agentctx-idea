@@ -41,6 +41,8 @@ This gated workflow prevents what [[simon-willison]] calls "house of cards code"
 - [[compound-pipeline]] — similar three-phase architecture, but at the task execution level
 - [[machine-verifiable-criteria]] — tasks derived from the spec must have verifiable criteria
 - [[curse-of-instructions]] — spec-driven development decomposes complex requirements to avoid instruction overload
+- [[skill-pattern-generator]] — Generator pattern uses templates as output specifications
+- [[skill-pattern-pipeline]] — Pipeline pattern mirrors spec-driven gating with hard checkpoints
 
 ## Sources
 

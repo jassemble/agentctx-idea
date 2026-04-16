@@ -10,7 +10,7 @@ tags:
 
 *Last updated: 2026-04-15*
 
-> _This page evolves as the wiki grows. Currently seeded from eleven ingests._
+> _This page evolves as the wiki grows. Currently seeded from twelve ingests._
 
 ## Core Patterns from the AI Agent Landscape
 
@@ -63,6 +63,8 @@ This creates a compound learning loop at a higher level of abstraction:
 The web-quality-skills repo encodes 150+ Lighthouse audits, WCAG 2.2 criteria, and SEO rules into this format. Each skill is a unit of compound knowledge that improves any project it's installed on.
 
 [[agentic-engine-optimization]] extends this to documentation: skill.md files signal what an API _does_ (declarative capabilities), not just how to call it. This is the Agent Skills pattern applied at the documentation/API level.
+
+[[5-agent-skill-design-patterns]] (Saboo & Nigam, via [[google-adk]]) takes this further: the skill *format* is now commoditized (30+ tools standardize on SKILL.md), so the challenge has shifted to **content design** — what patterns go *inside* a skill. Five named patterns (Tool Wrapper, Generator, Reviewer, Inversion, Pipeline) formalize strategies that were previously implicit. Crucially, **patterns compose**: the compound-product pipeline is effectively Inversion (Analysis) → Generator (Planning) → Pipeline (Execution) with Reviewer gates between phases. This composition thesis strengthens the compound learning loop at the community level — developers can now combine well-named patterns rather than reinventing skill logic from scratch.
 
 ## The Progressive Disclosure Pattern
 

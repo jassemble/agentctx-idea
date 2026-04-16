@@ -1,11 +1,8 @@
 ---
 title: "Self-Improving Coding Agents"
-source: "https://addyosmani.com/blog/self-improving-agents/"
-author:
-  - "[[Addy Osmani]]"
-published: 2026-01-31
-ingested: 2026-04-15
 type: article
+created: 2026-04-15
+updated: 2026-04-15
 tags:
   - "ai-agents"
   - "autonomous-coding"

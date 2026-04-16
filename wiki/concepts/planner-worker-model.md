@@ -41,6 +41,7 @@ For most practical use cases today, scaling means letting one capable agent loop
 
 - [[continuous-coding-loop]] — the loop each tier participates in
 - [[qa-validation-loops]] — judge agents are essentially QA
+- [[cursor]] — ran experiments with hundreds of agents in planner-worker-judge hierarchy
 
 ## Sources
 

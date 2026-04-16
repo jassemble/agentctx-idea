@@ -1,27 +1,29 @@
+---
+title: "Wiki Overview"
+created: 2026-04-15
+updated: 2026-04-15
+tags:
+  - "meta"
+  - "overview"
+---
+
 # Wiki Overview
 
 *Last updated: 2026-04-15*
 
 ## State
 
-The wiki has 11 sources ingested — seven articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, and the terminology debate around agentic engineering. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills, AEO, and the 70% problem.
+The wiki has 12 sources ingested — eight articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, and the terminology debate around agentic engineering. 22 entity pages, 54 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, and the 70% problem.
 
 ## Active Topics
 
-1. **Autonomous Coding Agents** — Ralph Wiggum loops, AGENTS.md persistence, QA validation, planner-worker scaling, risk management, machine-verifiable criteria, task explosion
-2. **Compound Learning Systems** — Philosophy of compounding improvement, Compound Engineering methodology, memory persistence channels, factory model retro step
-3. **Autonomy vs. Oversight** — Tension between full agent autonomy and human-in-the-loop skepticism (Willison), quality gates as resolution
-4. **Spec-Driven Development** — Four-phase gated workflow (Specify, Plan, Tasks, Implement), AI-generated specs, GitHub Spec Kit
-5. **Context Engineering** — Managing AI context through summaries, modular prompts, RAG, subagent delegation, ACE framework, token economics
-6. **Agent Skills Pattern** — Encoding domain expertise as portable, trigger-activated agent instructions
-7. **Core Web Vitals** — LCP, INP, CLS optimization with machine-verifiable numeric thresholds
-8. **Web Quality Engineering** — Performance budgets, SEO optimization, security best practices as structured agent knowledge
-9. **Prompt Engineering** — Curse of instructions, three-tier boundaries, modular prompts, pink elephant problem
-10. **Multi-Agent Orchestration** — Subagents, agent teams, conductor-to-orchestrator shift, orchestration tiers, quality gates, verification bottleneck
-11. **Human Cognitive Factors** — Cognitive load of parallel agents, ambient anxiety tax, comprehension debt, knowledge paradox, 70% problem
-12. **Agentic Engineering vs. Vibe Coding** — Terminology distinction, skill atrophy, demo-quality trap
-13. **Agentic Engine Optimization (AEO)** — Documentation for AI consumers, llms.txt, token economics, skill.md capability signaling
-14. **AGENTS.md Research** — Auto-generated vs. human-authored, pink elephant problem, hierarchy proposal, ACE framework
+1. **Agent Loop Fundamentals** — Ralph Wiggum loops, AGENTS.md persistence, QA validation, memory channels, risk management, machine-verifiable criteria, task decomposition (9 concepts)
+2. **Multi-Agent Orchestration** — Planner-worker model, subagents, agent teams, orchestration tiers, factory model, quality gates, verification bottleneck, conductor-to-orchestrator shift (9 concepts)
+3. **Context Engineering & Documentation** — Context management, bloat mitigation, curse of instructions, ACE framework, AGENTS.md hierarchy, pink elephant problem, llms.txt, token economics, AEO (10 concepts)
+4. **Specification & Agent Skills** — Spec-driven development, portable agent skills, self-clarification, browser testing, LLM fallback, config patterns, 5 skill design patterns (11 concepts)
+5. **Agentic Engineering Discipline** — Agentic engineering vs. vibe coding, knowledge paradox, 70% problem, demo-quality trap, skill atrophy, autonomy/oversight tension (7 concepts)
+6. **Human Cognitive Limits** — Cognitive load of parallel agents, ambient anxiety tax, comprehension debt (3 concepts)
+7. **Web Quality Domain** — Core Web Vitals, accessibility, SEO, performance budgets, security best practices (5 concepts)
 
 ## Recent Ingests
 
@@ -36,8 +38,9 @@ The wiki has 11 sources ingested — seven articles, two GitHub repositories, an
 9. [[self-improving-coding-agents]] — Osmani's comprehensive guide to autonomous coding agent loops (2026-04-15)
 10. [[compound-product-repo]] — Carson's open-source three-phase implementation (2026-04-15)
 11. [[web-quality-skills-repo]] — Osmani's Agent Skills collection encoding Lighthouse/WCAG/SEO expertise (2026-04-15)
+12. [[5-agent-skill-design-patterns]] — ⭐ Five content design patterns for SKILL.md (Saboo & Nigam, 2026-03-17)
 
-## Entity Pages (18)
+## Entity Pages (22)
 
 - [[addy-osmani]] — Article author, developer advocate at Google, creator of web-quality-skills, proposed "agentic engineering" and AEO terminology
 - [[andrej-karpathy]] — Coined "vibe coding," suggested "agentic engineering," "English as programming language"
@@ -57,8 +60,12 @@ The wiki has 11 sources ingested — seven articles, two GitHub repositories, an
 - [[eth-zurich-study]] — Gloaguen et al. research on LLM-generated vs. human-authored context files
 - [[arize-ai]] — Automated prompt optimization research for CLAUDE.md
 - [[compound-engineering-plugin]] — Every's Claude Code plugin for plan → work → review → compound cycle
+- [[compound-product]] — Open-source self-improving AI coding agent system (snarktank/compound-product)
+- [[google-adk]] — Google Agent Development Kit, first non-Claude/Cursor agent framework in the wiki
+- [[shubham-saboo]] — Co-author of 5 Agent Skill Design Patterns article
+- [[lavi-nigam]] — Co-author of 5 Agent Skill Design Patterns article
 
-## Concept Pages (38)
+## Concept Pages (54)
 
 - [[continuous-coding-loop]] — Core loop architecture
 - [[agents-md-pattern]] — Persistent context files
@@ -105,8 +112,17 @@ The wiki has 11 sources ingested — seven articles, two GitHub repositories, an
 - [[pink-elephant-problem]] — Anchoring bias from irrelevant AGENTS.md content
 - [[ace-framework]] — Agentic Context Engineering: dynamic context outperforms static by 12.3%
 - [[agents-md-hierarchy]] — Three-layer AGENTS.md architecture proposal
+- [[self-clarification-pattern]] — PRD skill's 5-question self-clarification framework
+- [[agent-browser-testing]] — Agent-browser integration for headless UI verification
+- [[compound-config-pattern]] — Configuration-driven pipeline parameterization
+- [[multi-provider-llm-fallback]] — Automatic LLM provider detection and fallback ordering
+- [[skill-pattern-tool-wrapper]] — On-demand library/API context injection via references/
+- [[skill-pattern-generator]] — Consistent structured output with templates and style guides
+- [[skill-pattern-reviewer]] — Modular rubric-based code review with severity classification
+- [[skill-pattern-inversion]] — Agent interviews user before acting, explicit gating
+- [[skill-pattern-pipeline]] — Strict multi-step workflow with hard checkpoints
 
-## Source Pages (11)
+## Source Pages (12)
 
 - [[the-70-percent-problem]] — Osmani's field guide to the 70% problem and knowledge paradox (2024-12-05)
 - [[agentic-engineering]] — Proposes "agentic engineering" terminology (2026-02-04)
@@ -119,6 +135,7 @@ The wiki has 11 sources ingested — seven articles, two GitHub repositories, an
 - [[self-improving-coding-agents]] — Comprehensive autonomous agent loop guide (2026-04-15)
 - [[compound-product-repo]] — Three-phase pipeline implementation (2026-04-15)
 - [[web-quality-skills-repo]] — Agent Skills for web quality (2026-04-15)
+- [[5-agent-skill-design-patterns]] — ⭐ Five SKILL.md content design patterns (2026-03-17)
 
 ## Contradictions Flagged
 

@@ -11,7 +11,7 @@ tags:
 
 # Compound Product
 
-**Type**: institution / open-source project
+**Type**: institution
 **First mentioned in**: [[self-improving-coding-agents]]
 
 ## Overview
@@ -54,7 +54,7 @@ This "compound pipeline" means the agent not only codes features but also decide
 - [[machine-verifiable-criteria]] — every task criterion must be boolean pass/fail
 - [[memory-persistence]] — the four-channel memory system
 - [[agents-md-pattern]] — the auto-updating knowledge file
-- [[autonomy-vs-oversight]] — PR-based resolution of the tension
+- [[autonomous-vs-oversight]] — PR-based resolution of the tension
 
 ## Sources
 

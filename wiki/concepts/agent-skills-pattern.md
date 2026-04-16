@@ -60,6 +60,46 @@ This pattern connects directly to the wiki's thesis on compound learning. The [[
 
 The pattern also demonstrates that [[machine-verifiable-criteria]] extends beyond coding: any domain with numeric thresholds (contrast ratios, page weight limits, timing budgets) can be encoded as agent-consumable skills with boolean pass/fail checks.
 
+### Trigger Phrase Examples from [[web-quality-skills-repo]]
+
+Trigger phrases act as a pattern-matching mechanism for activating the right skill contextually. Each skill registers a set of natural-language phrases that map user intent to domain expertise. The [[web-quality-skills-repo]] CLAUDE.md documents the following concrete mappings:
+
+| Skill | Trigger Phrases |
+|-------|----------------|
+| web-quality-audit | "audit", "quality review", "lighthouse" |
+| performance | "speed up", "optimize", "load time" |
+| core-web-vitals | "LCP", "INP", "CLS", "Core Web Vitals" |
+| accessibility | "a11y", "WCAG", "accessible" |
+| seo | "SEO", "meta tags", "search" |
+| best-practices | "security", "best practices", "modern" |
+
+This table illustrates several trigger phrase design strategies:
+
+- **Domain jargon as triggers**: Technical abbreviations ("LCP", "INP", "CLS", "a11y", "WCAG") route expert users directly to the right skill without ambiguity.
+- **Intent-based triggers**: Action-oriented phrases ("speed up", "optimize", "audit") capture what the user wants to accomplish rather than what they know about the domain.
+- **Overlap as a feature**: Some phrases could plausibly match multiple skills (e.g., "optimize" could relate to performance or SEO), which surfaces the trigger phrase ambiguity problem noted in Contradictions & Debates above. The agent or routing layer must disambiguate, often by examining surrounding context.
+- **Low-jargon entry points**: Phrases like "quality review" or "best practices" allow non-specialists to activate relevant skills without knowing the precise domain terminology.
+
+## Design Patterns
+
+The [[5-agent-skill-design-patterns]] article (Saboo & Nigam, 2026) identifies five recurring content design patterns for what goes *inside* a skill file. While the structure above covers skill *format* (YAML, triggers, directories), these patterns cover skill *content strategy*:
+
+| Pattern | Purpose | Key Mechanism |
+|---------|---------|---------------|
+| [[skill-pattern-tool-wrapper]] | On-demand library/API context | Load conventions from `references/` on trigger |
+| [[skill-pattern-generator]] | Consistent structured output | Fill templates from `assets/` with style guide from `references/` |
+| [[skill-pattern-reviewer]] | Modular rubric-based review | Load checklist, score by severity |
+| [[skill-pattern-inversion]] | Agent interviews user first | Explicit gating: "DO NOT proceed until all phases complete" |
+| [[skill-pattern-pipeline]] | Strict multi-step workflow | Sequential steps with hard checkpoints and approval gates |
+
+**Patterns compose**: a Pipeline can include a Reviewer step for quality checking; a Generator can start with Inversion to gather template variables. ADK's `SkillToolset` and progressive disclosure ensure agents only spend context tokens on patterns needed at runtime.
+
+**Retroactive classification** of existing wiki skills:
+- Web quality skills (CWV, A11Y, SEO, etc.) → Tool Wrapper
+- Compound-product PRD skill → Inversion (via [[self-clarification-pattern]])
+- Compound-product Tasks skill → Generator + Pipeline
+- Compound-product three-phase pipeline → Pipeline with Reviewer gates
+
 ## Contradictions & Debates
 
 - **Skill bloat vs. progressive disclosure**: Keeping SKILL.md under 500 lines requires discipline. If agents load the full skill on every trigger, context costs grow. The references/ pattern mitigates this, but agents need smart loading strategies.
@@ -75,3 +115,4 @@ The pattern also demonstrates that [[machine-verifiable-criteria]] extends beyon
 ## Sources
 
 - [[web-quality-skills-repo]] — full implementation of 6 skills following the specification
+- [[5-agent-skill-design-patterns]] — five content design patterns for skill logic (Tool Wrapper, Generator, Reviewer, Inversion, Pipeline)

@@ -59,6 +59,18 @@ Key additions beyond WCAG 2.1:
 
 Accessibility is not just a compliance checkbox — it's a design philosophy that overlaps significantly with web quality in general. Many accessibility practices (semantic HTML, proper heading hierarchy, descriptive link text) also benefit SEO and usability for all users. The [[web-quality-skills-repo]] treats accessibility as 30% of typical web quality issues, making it the second-largest category after performance.
 
+The [[web-quality-skills-repo]] provides concrete implementation patterns for the most common accessibility requirements:
+
+- **Modal focus traps**: Custom modals must cycle Tab/Shift+Tab through focusable elements and close on Escape. The native `<dialog>` element handles this automatically and is preferred when browser support allows.
+- **Skip link CSS**: A skip link (`<a href="#main-content" class="skip-link">`) is positioned off-screen (`top: -40px`) and slides into view on `:focus`, allowing keyboard users to bypass repetitive navigation.
+- **Live regions**: `aria-live="polite"` waits for a pause in screen reader speech; `aria-live="assertive"` interrupts immediately. A `requestAnimationFrame` trick is used to ensure repeated identical messages trigger new announcements — clear the container's `textContent` first, then set the new message inside `requestAnimationFrame()`.
+- **Form accessibility**: Every input requires a programmatically associated label (explicit `for`/`id` or implicit wrapping `<label>`). Error handling uses `aria-invalid="true"` on invalid fields, `aria-describedby` pointing to error message elements, and `role="alert"` or `aria-live` to announce errors to screen readers. On submit, focus moves to the first invalid field.
+- **Dragging movements alternatives (WCAG 2.5.7)**: Any drag action must offer a single-pointer alternative. The repo demonstrates button-based up/down controls (`aria-label="Move Item 1 up"`) alongside sortable lists, and notes this also applies to sliders, map panning, and colour pickers.
+- **Accessible authentication (WCAG 3.3.8)**: Login flows must not rely on cognitive function tests unless copy-paste/autofill is available or an alternative method exists (passkey, SSO, email link). At AAA (3.3.9), the object-recognition exception is removed.
+- **Focus not obscured (WCAG 2.4.11)**: `scroll-margin-top` (e.g., `80px`) on `:focus` and `:target` ensures focused elements are not hidden behind sticky headers or fixed bars.
+
+A key insight from the repo's testing guidance: achieving a Lighthouse Accessibility score of 100 does not guarantee true accessibility. Automated tools can check contrast ratios, alt text presence, and ARIA validity, but they cannot verify whether content is actually usable with assistive technology. Manual screen reader testing with VoiceOver (Mac) and NVDA (Windows) remains essential, covering keyboard navigation flow, focus order, heading navigation, and real-world interaction patterns.
+
 ## Contradictions & Debates
 
 - **WCAG 2.2 vs. WCAG 2.1**: Some organizations still target 2.1 AA. The new 2.2 criteria (especially target size and dragging movements) require design changes that may conflict with existing UI patterns.

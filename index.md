@@ -15,54 +15,77 @@
 - [[code-agent-orchestra]] — Comprehensive multi-agent orchestration patterns from O'Reilly AI CodeCon (Osmani, 2026-03-26)
 - [[stop-using-init-for-agents-md]] — Research showing auto-generated AGENTS.md hurts performance (Osmani, 2026-02-23)
 - [[claude-code-swarms]] — Agent teams feature launch, subagents vs. teams comparison (Osmani, 2026-02-05)
+- [[5-agent-skill-design-patterns]] — ⭐ Five SKILL.md content design patterns (Saboo & Nigam, 2026-03-17)
 
-## Concepts
+## Concepts (54)
 
+### Agent Loop Fundamentals
 - [[continuous-coding-loop]] — Ralph Wiggum technique: stateless iteration + fresh context per task
 - [[agents-md-pattern]] — Persistent context files for cross-iteration memory
 - [[compound-learning]] — Philosophy that recording learnings makes future improvements easier
-- [[qa-validation-loops]] — Automated testing and validation as first-class citizens in agent loops
-- [[planner-worker-model]] — Scaling through hierarchical agent orchestration (planner, worker, judge)
 - [[memory-persistence]] — Four channels: git history, progress logs, task state, agent knowledge
-- [[context-bloat]] — Managing and pruning context as the knowledge base grows
 - [[periodic-refocusing]] — Restarting with fresh planning to combat drift in long-running loops
+- [[qa-validation-loops]] — Automated testing and validation as first-class citizens in agent loops
 - [[risk-management]] — Safeguards for autonomous agents: sandboxing, permission gates, emergency stops
-- [[compound-pipeline]] — Three-phase architecture: Analysis → Planning → Execution
-- [[machine-verifiable-criteria]] — Boolean pass/fail acceptance criteria, no subjective judgments
 - [[task-explosion-pattern]] — Decompose tasks into 8-15 granular items, one concern each
+- [[machine-verifiable-criteria]] — Boolean pass/fail acceptance criteria, no subjective judgments
+
+### Multi-Agent Orchestration
+- [[planner-worker-model]] — Scaling through hierarchical agent orchestration (planner, worker, judge)
+- [[subagent-pattern]] — Simplest multi-agent pattern: focused delegation with manual coordination
+- [[agent-teams]] — Claude Code's true parallel execution with shared task list and peer messaging
+- [[orchestration-tiers]] — Three-tier tool landscape: in-process, local orchestrators, cloud async
+- [[factory-model]] — Six-step production line: Plan → Spawn → Monitor → Verify → Integrate → Retro
+- [[compound-pipeline]] — Three-phase architecture: Analysis → Planning → Execution
+- [[quality-gates]] — Plan approval, hooks, and AGENTS.md compound learning as verification
+- [[verification-bottleneck]] — Verification is the bottleneck, not generation
+- [[conductor-to-orchestrator-shift]] — From single synchronous agent to multi-agent async coordination
+
+### Context Engineering & Documentation
+- [[context-engineering]] — Managing AI context through summaries, modular prompts, RAG
+- [[context-bloat]] — Managing and pruning context as the knowledge base grows
+- [[curse-of-instructions]] — LLM adherence drops as instruction count grows
+- [[three-tier-boundaries]] — Always/Ask/Never constraint system for AI agents
+- [[ace-framework]] — Agentic Context Engineering: dynamic context outperforms static by 12.3%
+- [[agents-md-hierarchy]] — Three-layer AGENTS.md architecture: protocol + persona files + maintenance subagent
+- [[pink-elephant-problem]] — Anchoring bias from irrelevant content in AGENTS.md
+- [[llms-txt]] — Sitemap for AI agents, analogous to sitemap.xml for search crawlers
+- [[token-economics]] — Token count as first-class documentation metric
+- [[agentic-engine-optimization]] — Documentation optimization for AI consumers (AEO), six-layer stack
+
+### Specification & Agent Skills
+- [[spec-driven-development]] — Four-phase gated workflow: Specify -> Plan -> Tasks -> Implement
+- [[agent-skills-pattern]] — Encoding domain expertise as portable agent-consumable skills
+- [[self-clarification-pattern]] — PRD skill's 5-question self-clarification framework (no user input needed)
+- [[agent-browser-testing]] — Agent-browser integration for headless UI verification in autonomous loops
+- [[multi-provider-llm-fallback]] — Automatic LLM provider detection and fallback ordering across providers
+- [[compound-config-pattern]] — Configuration-driven pipeline parameterization via compound.config.json
+- [[skill-pattern-tool-wrapper]] — On-demand library/API context injection via skill references/
+- [[skill-pattern-generator]] — Consistent structured output with templates and style guides
+- [[skill-pattern-reviewer]] — Modular rubric-based code review with severity classification
+- [[skill-pattern-inversion]] — Agent interviews user before acting, explicit gating instructions
+- [[skill-pattern-pipeline]] — Strict multi-step workflow with hard checkpoints and approval gates
+
+### Agentic Engineering Discipline
+- [[agentic-engineering]] — Disciplined agent-assisted development with human oversight (vs. vibe coding)
+- [[vibe-coding]] — Prompt-accept-don't-review style of AI programming
+- [[knowledge-paradox]] — AI helps experienced developers more than beginners
+- [[seventy-percent-problem]] — Non-engineers hit a wall at ~70% completion with AI coding
+- [[demo-quality-trap]] — Impressive AI demos that collapse under real-world use
+- [[skill-atrophy]] — Risk of losing engineering fundamentals by over-relying on AI
 - [[autonomous-vs-oversight]] — Tension between agent autonomy and human review gates
+
+### Human Cognitive Limits
+- [[cognitive-load-of-parallel-agents]] — Three-fold human cost: context switching, judgment calls, trust calibration
+- [[ambient-anxiety-tax]] — Background vigilance cost of running multiple agents in parallel
+- [[comprehension-debt]] — Knowledge gap when agents generate faster than humans understand
+
+### Web Quality Domain
 - [[core-web-vitals]] — LCP, INP, CLS optimization with numeric thresholds
 - [[web-accessibility]] — WCAG 2.2 compliance, POUR principles, new 2.2 criteria
 - [[seo-optimization]] — Technical and on-page SEO, structured data (JSON-LD)
 - [[performance-budget]] — Quantitative resource constraints for web projects
 - [[web-security-best-practices]] — HTTPS, CSP, input sanitization, dependency auditing
-- [[agent-skills-pattern]] — Encoding domain expertise as portable agent-consumable skills
-- [[context-engineering]] — Managing AI context through summaries, modular prompts, RAG
-- [[spec-driven-development]] — Four-phase gated workflow: Specify -> Plan -> Tasks -> Implement
-- [[curse-of-instructions]] — LLM adherence drops as instruction count grows
-- [[three-tier-boundaries]] — Always/Ask/Never constraint system for AI agents
-- [[knowledge-paradox]] — AI helps experienced developers more than beginners
-- [[seventy-percent-problem]] — Non-engineers hit a wall at ~70% completion with AI coding
-- [[demo-quality-trap]] — Impressive AI demos that collapse under real-world use
-- [[agentic-engineering]] — Disciplined agent-assisted development with human oversight (vs. vibe coding)
-- [[vibe-coding]] — Prompt-accept-don't-review style of AI programming
-- [[skill-atrophy]] — Risk of losing engineering fundamentals by over-relying on AI
-- [[agentic-engine-optimization]] — Documentation optimization for AI consumers (AEO), six-layer stack
-- [[llms-txt]] — Sitemap for AI agents, analogous to sitemap.xml for search crawlers
-- [[token-economics]] — Token count as first-class documentation metric
-- [[cognitive-load-of-parallel-agents]] — Three-fold human cost: context switching, judgment calls, trust calibration
-- [[ambient-anxiety-tax]] — Background vigilance cost of running multiple agents in parallel
-- [[comprehension-debt]] — Knowledge gap when agents generate faster than humans understand
-- [[conductor-to-orchestrator-shift]] — From single synchronous agent to multi-agent async coordination
-- [[subagent-pattern]] — Simplest multi-agent pattern: focused delegation with manual coordination
-- [[agent-teams]] — Claude Code's true parallel execution with shared task list and peer messaging
-- [[orchestration-tiers]] — Three-tier tool landscape: in-process, local orchestrators, cloud async
-- [[quality-gates]] — Plan approval, hooks, and AGENTS.md compound learning as verification
-- [[factory-model]] — Six-step production line: Plan → Spawn → Monitor → Verify → Integrate → Retro
-- [[verification-bottleneck]] — Verification is the bottleneck, not generation
-- [[pink-elephant-problem]] — Anchoring bias from irrelevant content in AGENTS.md
-- [[ace-framework]] — Agentic Context Engineering: dynamic context outperforms static by 12.3%
-- [[agents-md-hierarchy]] — Three-layer AGENTS.md architecture: protocol + persona files + maintenance subagent
 
 ## Entities
 
@@ -84,6 +107,10 @@
 - [[eth-zurich-study]] — Gloaguen et al.: LLM-generated context files reduce success ~3%, increase cost 20%+
 - [[arize-ai]] — Automated prompt optimization: +5.19% accuracy cross-repo, +10.87% in-repo
 - [[compound-engineering-plugin]] — Every's Claude Code plugin for plan → work → review → compound cycle
+- [[compound-product]] — Open-source self-improving AI coding agent system (snarktank/compound-product)
+- [[google-adk]] — Google Agent Development Kit, first non-Claude/Cursor agent framework
+- [[shubham-saboo]] — Co-author of 5 Agent Skill Design Patterns article
+- [[lavi-nigam]] — Co-author of 5 Agent Skill Design Patterns article
 
 ## Questions / Analyses
 
@@ -95,5 +122,5 @@
 
 ## Overview & Synthesis
 
-- [[overview]] — Current state of the wiki (11 sources, 18 entities, 38+ concepts)
-- [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding
+- [[overview]] — Current state of the wiki (12 sources, 22 entities, 54 concepts)
+- [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding, skill design pattern composition

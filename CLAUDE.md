@@ -36,17 +36,19 @@ When the user provides a new source (pastes text, provides a file path, URL, or 
 4. Update `wiki/overview.md` with any new topics/entities discovered
 5. Create or update relevant entity pages in `wiki/entities/` and concept pages in `wiki/concepts/`
 6. If the source introduces a contradiction or correction to an existing page, flag it explicitly with `[Superseded YYYY-MM-DD]` or `[Contradicts: page-name]` annotations in the affected wiki page
-7. Update `index.md` with new/modified pages
-8. Append a structured entry to `log.md` (see Log Format below)
+7. Update `index.md` with new/modified pages (place concepts in the appropriate cluster section)
+8. Update `wiki/routing.md` if the new page introduces a new cluster or adds keywords to an existing one
+9. Append a structured entry to `log.md` (see Log Format below)
 
 ### Query
 
 When the user asks a question:
 
-1. Read `index.md` first to identify relevant pages
-2. Read the specific wiki pages that are relevant
-3. Synthesize a thorough answer citing wiki pages inline with `[[page-name]]` links
-4. If the answer is substantial (comparison, analysis, novel insight), propose filing it as a new page in `wiki/questions/` or `wiki/comparisons/`
+1. Read `wiki/routing.md` first (~400 tokens) to identify which topic cluster(s) match the query
+2. Read the relevant cluster section(s) in `index.md` to find specific page slugs
+3. Read the specific wiki pages that are relevant
+4. Synthesize a thorough answer citing wiki pages inline with `[[page-name]]` links
+5. If the answer is substantial (comparison, analysis, novel insight), propose filing it as a new page in `wiki/questions/` or `wiki/comparisons/`
 
 ### Lint
 
