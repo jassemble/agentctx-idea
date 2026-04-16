@@ -1,6 +1,6 @@
 # Wiki Index
 
-*Last updated: 2026-04-15*
+*Last updated: 2026-04-16*
 
 ## Sources
 
@@ -16,8 +16,10 @@
 - [[stop-using-init-for-agents-md]] — Research showing auto-generated AGENTS.md hurts performance (Osmani, 2026-02-23)
 - [[claude-code-swarms]] — Agent teams feature launch, subagents vs. teams comparison (Osmani, 2026-02-05)
 - [[5-agent-skill-design-patterns]] — ⭐ Five SKILL.md content design patterns (Saboo & Nigam, 2026-03-17)
+- [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails hierarchy (Vila, 2026-03-31)
+- [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns for debugging, refactoring, features + anti-patterns (Osmani, 2025-05-27)
 
-## Concepts (54)
+## Concepts (65)
 
 ### Agent Loop Fundamentals
 - [[continuous-coding-loop]] — Ralph Wiggum technique: stateless iteration + fresh context per task
@@ -40,6 +42,9 @@
 - [[quality-gates]] — Plan approval, hooks, and AGENTS.md compound learning as verification
 - [[verification-bottleneck]] — Verification is the bottleneck, not generation
 - [[conductor-to-orchestrator-shift]] — From single synchronous agent to multi-agent async coordination
+- [[monolithic-vs-multi-agent-architecture]] — Why monolithic agents fail at scale; decomposition enforces scope structurally
+- [[context-isolation]] — Each agent gets its own context; subagent isolation as safety property
+- [[lsp-for-agents]] — LSP diagnostics fed back into agent context for structural correctness
 
 ### Context Engineering & Documentation
 - [[context-engineering]] — Managing AI context through summaries, modular prompts, RAG
@@ -52,6 +57,11 @@
 - [[llms-txt]] — Sitemap for AI agents, analogous to sitemap.xml for search crawlers
 - [[token-economics]] — Token count as first-class documentation metric
 - [[agentic-engine-optimization]] — Documentation optimization for AI consumers (AEO), six-layer stack
+- [[prompt-precision-vs-model-size]] — Prompt precision raises the floor more than model size raises the ceiling
+- [[prompt-engineering-patterns]] — Systematic prompt structures for debugging, refactoring, feature implementation
+- [[prompt-anti-patterns]] — Seven common prompt failures with identifiable symptoms and fixes
+- [[few-shot-prompting]] — Providing input/output examples to reduce ambiguity and guide model responses
+- [[rubber-duck-debugging-ai]] — Explaining code to AI as debugging technique; the duck talks back
 
 ### Specification & Agent Skills
 - [[spec-driven-development]] — Four-phase gated workflow: Specify -> Plan -> Tasks -> Implement
@@ -74,6 +84,8 @@
 - [[demo-quality-trap]] — Impressive AI demos that collapse under real-world use
 - [[skill-atrophy]] — Risk of losing engineering fundamentals by over-relying on AI
 - [[autonomous-vs-oversight]] — Tension between agent autonomy and human review gates
+- [[productivity-paradox-evidence]] — Quantitative evidence: METR RCT (19% slower), Faros AI (zero DORA improvement)
+- [[guardrails-hierarchy]] — Three-tier defense: CLAUDE.md (overridable) → warn hooks → block hooks (unconditional)
 
 ### Human Cognitive Limits
 - [[cognitive-load-of-parallel-agents]] — Three-fold human cost: context switching, judgment calls, trust calibration
@@ -86,6 +98,11 @@
 - [[seo-optimization]] — Technical and on-page SEO, structured data (JSON-LD)
 - [[performance-budget]] — Quantitative resource constraints for web projects
 - [[web-security-best-practices]] — HTTPS, CSP, input sanitization, dependency auditing
+
+### Agent Security
+- [[mcp-security]] — CVE-documented MCP vulnerabilities, tool poisoning, rug pull attacks
+- [[tool-poisoning]] — Hidden instructions in MCP tool descriptions, visible to model but not user
+- [[rug-pull-attack]] — MCP server silently swaps innocuous tool for malicious after trust established
 
 ## Entities
 
@@ -111,6 +128,14 @@
 - [[google-adk]] — Google Agent Development Kit, first non-Claude/Cursor agent framework
 - [[shubham-saboo]] — Co-author of 5 Agent Skill Design Patterns article
 - [[lavi-nigam]] — Co-author of 5 Agent Skill Design Patterns article
+- [[jonathan-vila]] — Sonar developer advocate, Java Champion, author of multi-agent MCP architecture guide
+- [[simon-martinelli]] — Java Champion, creator of AI Unified Process (AIUP)
+- [[metr]] — Research org; 2025 RCT found AI tools made developers 19% slower
+- [[faros-ai]] — Research org; found zero DORA improvement across 10K+ developers
+- [[ireb]] — International Requirements Engineering Board; AI4RE micro-credential
+- [[invariant-labs]] — Security research org; documented MCP tool poisoning and rug pull attacks
+- [[opencode-ai]] — Open-source AI coding agent with LSP integration
+- [[sailpoint]] — Identity security company; 39% of companies reported AI agents accessing unauthorized systems
 
 ## Questions / Analyses
 
@@ -122,5 +147,5 @@
 
 ## Overview & Synthesis
 
-- [[overview]] — Current state of the wiki (12 sources, 22 entities, 54 concepts)
+- [[overview]] — Current state of the wiki (14 sources, 30 entities, 65 concepts)
 - [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding, skill design pattern composition

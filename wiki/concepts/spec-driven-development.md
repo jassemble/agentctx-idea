@@ -2,7 +2,7 @@
 title: "Spec-Driven Development"
 category: methodology
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "spec-driven-development"
   - "workflow"
@@ -30,6 +30,10 @@ The four phases:
 
 This gated workflow prevents what [[simon-willison]] calls "house of cards code" — fragile AI outputs that collapse under scrutiny. The spec is committed to version control and tracked like code.
 
+**SDD — Specification-Driven Development** ([[best-practices-ai-agents-subagents-skills-mcp]]) extends this with a concrete artifact: a YAML spec file committed to the repo that defines scope, forbidden actions, tools, output format, escalation conditions, and test cases. The spec drives the system prompt, implementation, and test suite. Every field maps directly to a constraint — `forbidden_actions` becomes a hard block in the system prompt, `tools` is the exact list the implementation registers, `test_cases` become the automated test suite. When the agent misbehaves, update the spec first — then the implementation follows. The spec is the artifact; the code is its current expression.
+
+The AI Unified Process (AIUP) by [[simon-martinelli]] puts specifications at the centre: its core artifact is the System Use Case. IREB's AI4RE micro-credential covers requirements engineering in the age of AI. Both reinforce the spec-first principle from an enterprise/process perspective.
+
 ## Contradictions & Debates
 
 - The four-phase gated process adds upfront cost — [[agentic-engineering]] argues this cost is repaid in output quality, but [[vibe-coding]] practitioners argue the overhead kills iteration speed for prototyping.
@@ -47,3 +51,4 @@ This gated workflow prevents what [[simon-willison]] calls "house of cards code"
 ## Sources
 
 - [[spec-writing-for-ai-agents]] — primary source, five principles of spec writing
+- [[best-practices-ai-agents-subagents-skills-mcp]] — SDD with YAML spec artifact, AIUP, IREB AI4RE

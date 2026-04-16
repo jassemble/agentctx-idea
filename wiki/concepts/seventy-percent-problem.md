@@ -2,7 +2,7 @@
 title: "70% Problem"
 category: phenomenon
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "ai-productivity"
   - "limits"
@@ -23,6 +23,8 @@ Articulated by Osmani in [[the-70-percent-problem]], this is the practical manif
 
 The article suggests AI tools are best viewed as prototyping accelerators for experienced developers, learning aids for committed learners, and MVP generators for idea validation — not yet the coding democratization many hoped for.
 
+**Quantitative evidence** (from [[best-practices-ai-agents-subagents-skills-mcp]]): A 2025 METR RCT (16 experienced developers, 246 tasks) found AI tools made developers **19% slower** while they believed they were **20% faster** — the perceived-vs-actual gap directly measures the 70% problem. Faros AI found zero DORA improvement across 10,000+ developers despite 75% adoption. See [[productivity-paradox-evidence]] for full analysis.
+
 ## Contradictions & Debates
 
 - [[agentic-engineering]] argues the gap will narrow as tools improve, but the fundamentals requirement won't disappear
@@ -38,3 +40,5 @@ The article suggests AI tools are best viewed as prototyping accelerators for ex
 ## Sources
 
 - [[the-70-percent-problem]] — introduces and names the problem
+- [[best-practices-ai-agents-subagents-skills-mcp]] — provides quantitative evidence (METR RCT, Faros AI)
+- [[prompt-engineering-playbook-for-programmers]] — the vague prompt anti-pattern as a contributor to the 70% wall

@@ -2,7 +2,7 @@
 title: "Curse of Instructions"
 category: phenomenon
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "prompt-engineering"
   - "llm"
@@ -56,3 +56,5 @@ LLMs use attention mechanisms where each token attends to every other token. As 
 
 - [[spec-writing-for-ai-agents]] — cites research validating the effect across GPT-4 and Claude; primary motivation for spec decomposition
 - [[self-improving-coding-agents]] — implicitly addresses through Ralph Wiggum technique: fresh context per session prevents instruction accumulation
+- [[prompt-anti-patterns]] — the overloaded prompt anti-pattern is the curse of instructions at the prompt level
+- [[best-practices-ai-agents-subagents-skills-mcp]] — monolithic agent "context collapse" is the curse of instructions at the architecture level

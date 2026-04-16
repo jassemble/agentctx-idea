@@ -1,7 +1,7 @@
 ---
 title: "Wiki Overview"
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "meta"
   - "overview"
@@ -9,21 +9,22 @@ tags:
 
 # Wiki Overview
 
-*Last updated: 2026-04-15*
+*Last updated: 2026-04-16*
 
 ## State
 
-The wiki has 12 sources ingested — eight articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, and the terminology debate around agentic engineering. 22 entity pages, 54 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, and the 70% problem.
+The wiki has 14 sources ingested — ten articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, the terminology debate around agentic engineering, MCP security, guardrails architecture, and prompt engineering patterns. 30 entity pages, 65 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, the 70% problem, MCP security vulnerabilities, and prompt engineering anti-patterns.
 
 ## Active Topics
 
 1. **Agent Loop Fundamentals** — Ralph Wiggum loops, AGENTS.md persistence, QA validation, memory channels, risk management, machine-verifiable criteria, task decomposition (9 concepts)
-2. **Multi-Agent Orchestration** — Planner-worker model, subagents, agent teams, orchestration tiers, factory model, quality gates, verification bottleneck, conductor-to-orchestrator shift (9 concepts)
-3. **Context Engineering & Documentation** — Context management, bloat mitigation, curse of instructions, ACE framework, AGENTS.md hierarchy, pink elephant problem, llms.txt, token economics, AEO (10 concepts)
+2. **Multi-Agent Orchestration** — Planner-worker model, subagents, agent teams, orchestration tiers, factory model, quality gates, verification bottleneck, conductor-to-orchestrator shift, monolithic vs. multi-agent architecture, context isolation, LSP for agents (12 concepts)
+3. **Context Engineering & Documentation** — Context management, bloat mitigation, curse of instructions, ACE framework, AGENTS.md hierarchy, pink elephant problem, llms.txt, token economics, AEO, prompt precision vs. model size, prompt patterns, prompt anti-patterns, few-shot prompting, rubber duck debugging (15 concepts)
 4. **Specification & Agent Skills** — Spec-driven development, portable agent skills, self-clarification, browser testing, LLM fallback, config patterns, 5 skill design patterns (11 concepts)
-5. **Agentic Engineering Discipline** — Agentic engineering vs. vibe coding, knowledge paradox, 70% problem, demo-quality trap, skill atrophy, autonomy/oversight tension (7 concepts)
+5. **Agentic Engineering Discipline** — Agentic engineering vs. vibe coding, knowledge paradox, 70% problem, demo-quality trap, skill atrophy, autonomy/oversight tension, productivity paradox evidence, guardrails hierarchy (9 concepts)
 6. **Human Cognitive Limits** — Cognitive load of parallel agents, ambient anxiety tax, comprehension debt (3 concepts)
 7. **Web Quality Domain** — Core Web Vitals, accessibility, SEO, performance budgets, security best practices (5 concepts)
+8. **Agent Security** — MCP security vulnerabilities, tool poisoning, rug pull attacks (3 concepts)
 
 ## Recent Ingests
 
@@ -39,8 +40,10 @@ The wiki has 12 sources ingested — eight articles, two GitHub repositories, an
 10. [[compound-product-repo]] — Carson's open-source three-phase implementation (2026-04-15)
 11. [[web-quality-skills-repo]] — Osmani's Agent Skills collection encoding Lighthouse/WCAG/SEO expertise (2026-04-15)
 12. [[5-agent-skill-design-patterns]] — ⭐ Five content design patterns for SKILL.md (Saboo & Nigam, 2026-03-17)
+13. [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails (Vila, 2026-03-31)
+14. [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns + anti-patterns for coding (Osmani, 2025-05-27)
 
-## Entity Pages (22)
+## Entity Pages (30)
 
 - [[addy-osmani]] — Article author, developer advocate at Google, creator of web-quality-skills, proposed "agentic engineering" and AEO terminology
 - [[andrej-karpathy]] — Coined "vibe coding," suggested "agentic engineering," "English as programming language"
@@ -64,8 +67,16 @@ The wiki has 12 sources ingested — eight articles, two GitHub repositories, an
 - [[google-adk]] — Google Agent Development Kit, first non-Claude/Cursor agent framework in the wiki
 - [[shubham-saboo]] — Co-author of 5 Agent Skill Design Patterns article
 - [[lavi-nigam]] — Co-author of 5 Agent Skill Design Patterns article
+- [[jonathan-vila]] — Sonar developer advocate, Java Champion, author of multi-agent MCP architecture guide
+- [[simon-martinelli]] — Java Champion, creator of AI Unified Process (AIUP)
+- [[metr]] — Research org; 2025 RCT found AI tools made developers 19% slower
+- [[faros-ai]] — Research org; found zero DORA improvement across 10K+ developers
+- [[ireb]] — International Requirements Engineering Board; AI4RE micro-credential
+- [[invariant-labs]] — Security research org; documented MCP tool poisoning and rug pull attacks
+- [[opencode-ai]] — Open-source AI coding agent with LSP integration
+- [[sailpoint]] — Identity security company; 39% of companies reported AI agents accessing unauthorized systems
 
-## Concept Pages (54)
+## Concept Pages (65)
 
 - [[continuous-coding-loop]] — Core loop architecture
 - [[agents-md-pattern]] — Persistent context files
@@ -121,8 +132,21 @@ The wiki has 12 sources ingested — eight articles, two GitHub repositories, an
 - [[skill-pattern-reviewer]] — Modular rubric-based code review with severity classification
 - [[skill-pattern-inversion]] — Agent interviews user before acting, explicit gating
 - [[skill-pattern-pipeline]] — Strict multi-step workflow with hard checkpoints
+- [[monolithic-vs-multi-agent-architecture]] — Why monolithic agents fail at scale; decomposition enforces scope
+- [[context-isolation]] — Each agent gets its own context; subagent isolation as safety property
+- [[lsp-for-agents]] — LSP diagnostics fed back into agent context for structural correctness
+- [[mcp-security]] — CVE-documented MCP vulnerabilities, tool poisoning, rug pull attacks
+- [[tool-poisoning]] — Hidden instructions in MCP tool descriptions, visible to model but not user
+- [[rug-pull-attack]] — MCP server silently swaps innocuous tool for malicious after trust established
+- [[guardrails-hierarchy]] — Three-tier defense: CLAUDE.md → warn hooks → block hooks
+- [[prompt-precision-vs-model-size]] — Prompt precision raises the floor more than model size raises the ceiling
+- [[productivity-paradox-evidence]] — METR RCT (19% slower), Faros AI (zero DORA improvement)
+- [[prompt-engineering-patterns]] — Systematic prompt structures for debugging, refactoring, features
+- [[prompt-anti-patterns]] — Seven common prompt failures with symptoms and fixes
+- [[few-shot-prompting]] — Providing input/output examples to reduce ambiguity
+- [[rubber-duck-debugging-ai]] — Explaining code to AI as debugging technique
 
-## Source Pages (12)
+## Source Pages (14)
 
 - [[the-70-percent-problem]] — Osmani's field guide to the 70% problem and knowledge paradox (2024-12-05)
 - [[agentic-engineering]] — Proposes "agentic engineering" terminology (2026-02-04)
@@ -136,6 +160,8 @@ The wiki has 12 sources ingested — eight articles, two GitHub repositories, an
 - [[compound-product-repo]] — Three-phase pipeline implementation (2026-04-15)
 - [[web-quality-skills-repo]] — Agent Skills for web quality (2026-04-15)
 - [[5-agent-skill-design-patterns]] — ⭐ Five SKILL.md content design patterns (2026-03-17)
+- [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails (Vila, 2026-03-31)
+- [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns + anti-patterns (Osmani, 2025-05-27)
 
 ## Contradictions Flagged
 
@@ -144,6 +170,8 @@ The wiki has 12 sources ingested — eight articles, two GitHub repositories, an
 - **Vibe coding vs. engineering**: [[spec-writing-for-ai-agents]] identifies AI prototyping without specs as risky, while other sources celebrate open-ended coding. [[agentic-engineering]] formalizes the distinction with terminology.
 - **AGENTS.md paradox**: [[stop-using-init-for-agents-md]] shows LLM-generated AGENTS.md hurts performance (ETH Zurich: -2-3% success, +20% cost) while human-authored helps (~4% improvement). [[lulla-et-al]] shows human-authored files reduce runtime 28.64%. The resolution: content matters more than presence.
 - **Osmani's dual stance**: [[the-70-percent-problem]] warns about AI limitations and the knowledge paradox, while other sources ([[code-agent-orchestra]], [[claude-code-swarms]]) celebrate multi-agent capabilities. [[agentic-engineering]] resolves: celebrate the capability, but with discipline and oversight.
+- **CLAUDE.md as guardrail vs. suggestion**: [[best-practices-ai-agents-subagents-skills-mcp]] documents a $30K incident where CLAUDE.md rules were overridden by context pressure, arguing for hooks as unconditional enforcement. But [[stop-using-init-for-agents-md]] shows that well-crafted CLAUDE.md files improve performance. Resolution: [[guardrails-hierarchy]] — CLAUDE.md for guidance, hooks for enforcement.
+- **Productivity paradox**: METR RCT found AI tools made developers 19% slower; [[best-practices-ai-agents-subagents-skills-mcp]] argues better architecture makes problems "visible, testable, and fixable." The question is whether architecture improvements will flip the METR result.
 
 ## Open Questions
 
@@ -156,3 +184,6 @@ The wiki has 12 sources ingested — eight articles, two GitHub repositories, an
 - Will the AGENTS.md hierarchy proposal be adopted by major coding agents?
 - How will the verification bottleneck evolve as automated testing improves?
 - Does the knowledge paradox diminish as AI tools become better teachers?
+- Will MCP security CVEs slow adoption of the multi-agent architecture, or will guardrails/hooks be sufficient?
+- How does prompt precision vs. model size trade off for creative/exploratory tasks vs. well-specified tasks?
+- Can the guardrails hierarchy (CLAUDE.md → warn → block) generalize beyond Claude Code to other agent frameworks?

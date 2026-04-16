@@ -2,7 +2,7 @@
 title: "Addy Osmani"
 type: person
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "author"
   - "ai"
@@ -22,12 +22,15 @@ Addy Osmani is a developer advocate and engineer at Google, known for his work o
 - **2026-01-31**: First encountered in [[self-improving-coding-agents]] — authored comprehensive guide to autonomous coding agent loops
 - **2026-04-15**: Updated from [[web-quality-skills-repo]] — confirmed as creator of web-quality-skills Agent Skills collection
 - **2026-04-15**: Updated from 7 new sources — authored [[the-70-percent-problem]] (2024-12-05), [[agentic-engineering]] (2026-02-04), [[agentic-engine-optimization]] (2026-04-11), [[parallel-agent-limit]] (2026-04-07), [[code-agent-orchestra]] (2026-03-26), [[stop-using-init-for-agents-md]] (2026-02-23), [[claude-code-swarms]] (2026-02-05). Proposed "agentic engineering" as terminology, introduced AEO, documented cognitive costs of parallel agents, cataloged multi-agent orchestration patterns
+- **2026-04-16**: Updated from [[prompt-engineering-playbook-for-programmers]] (2025-05-27) — authored systematic playbook for prompt engineering in software development, covering debugging/refactoring/feature implementation patterns and anti-patterns
 
 ## Related Concepts
 
 - [[agents-md-pattern]] — Osmani's article details this pattern; his web-quality-skills repo is a concrete implementation
 - [[core-web-vitals]] — domain expertise encoded in the skills
 - [[agent-skills-pattern]] — the specification format used in the repo
+- [[prompt-engineering-patterns]] — the operational techniques from his playbook
+- [[prompt-anti-patterns]] — the failure modes cataloged in his playbook
 
 ## Sources
 

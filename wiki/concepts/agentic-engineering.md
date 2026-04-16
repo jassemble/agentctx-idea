@@ -2,7 +2,7 @@
 title: "Agentic Engineering"
 category: methodology
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "methodology"
   - "terminology"
@@ -42,8 +42,11 @@ Critically, agentic engineering disproportionately benefits senior engineers —
 - [[skill-atrophy]] — the risk for juniors
 - [[spec-driven-development]] — the spec-writing process that underlies agentic engineering
 - [[autonomous-vs-oversight]] — agentic engineering's answer: autonomy with oversight gates
+- [[prompt-engineering-patterns]] — the operational techniques for effective AI interaction under agentic engineering
+- [[guardrails-hierarchy]] — the enforcement mechanism from suggestion to unconditional block
 
 ## Sources
 
 - [[agentic-engineering]] — defines and advocates the term
 - [[the-70-percent-problem]] — anticipates the concept without naming it
+- [[prompt-engineering-playbook-for-programmers]] — the operational playbook for agentic engineering in practice

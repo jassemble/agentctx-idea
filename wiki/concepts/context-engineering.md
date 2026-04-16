@@ -2,7 +2,7 @@
 title: "Context Engineering"
 category: methodology
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "context-management"
   - "prompt-engineering"
@@ -35,6 +35,7 @@ The [[curse-of-instructions]] is the primary motivation: as more instructions or
 - [[stop-using-init-for-agents-md]] shows that intuition about what context agents need is often wrong — what seems obviously useful to humans may be noise to the model (Arize AI's optimizer found different optimal instructions).
 - The ACE framework ([[ace-framework]]) validates dynamic context over static, but production implementations of adaptive context loading are still rare.
 - There's tension between "start fresh each session" and the compound learning value of accumulated context — the right balance depends on task type.
+- [[best-practices-ai-agents-subagents-skills-mcp]] adds that MCP servers inject tool definitions into the context window, creating context pollution — multiple servers erode the efficiency gains of specialization via token overhead. This is context engineering at the architecture level: every MCP tool added must justify its context cost.
 
 ## Related Concepts
 
@@ -44,6 +45,7 @@ The [[curse-of-instructions]] is the primary motivation: as more instructions or
 - [[ace-framework]] — research validation that dynamic context outperforms static by 12.3%
 - [[agents-md-hierarchy]] — the practical architecture for selective context loading
 - [[agentic-engine-optimization]] — context engineering applied to documentation
+- [[best-practices-ai-agents-subagents-skills-mcp]] — MCP context pollution and context isolation
 - [[token-economics]] — the quantitative constraint that makes context engineering necessary
 - [[skill-pattern-tool-wrapper]] — Tool Wrapper pattern is context engineering applied to skill files
 
@@ -52,3 +54,5 @@ The [[curse-of-instructions]] is the primary motivation: as more instructions or
 - [[spec-writing-for-ai-agents]] — detailed section on context engineering and management
 - [[stop-using-init-for-agents-md]] — empirical evidence for context engineering via ACE framework and AGENTS.md research
 - [[agentic-engine-optimization]] — AEO as context engineering for documentation
+- [[context-isolation]] — context engineering at the architecture level (subagent isolation)
+- [[prompt-engineering-patterns]] — the operational techniques for crafting effective context

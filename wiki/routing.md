@@ -1,7 +1,7 @@
 ---
 title: "Query Routing"
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-16
 tags:
   - "meta"
   - "routing"
@@ -16,11 +16,11 @@ Keywords: loop, iteration, Ralph, stateless, memory, persistence, compound learn
 Entry points: [[continuous-coding-loop]], [[compound-learning]], [[qa-validation-loops]]
 
 ## Multi-Agent Orchestration
-Keywords: planner, worker, subagent, swarm, team, orchestration, factory, pipeline, conductor, verification, quality gate, scaling
+Keywords: planner, worker, subagent, swarm, team, orchestration, factory, pipeline, conductor, verification, quality gate, scaling, monolithic, decomposition, isolation, LSP
 Entry points: [[planner-worker-model]], [[factory-model]], [[orchestration-tiers]]
 
 ## Context Engineering & Documentation
-Keywords: context, bloat, instructions, curse, boundaries, ACE, AGENTS.md, hierarchy, pink elephant, llms.txt, token, AEO, documentation, prompt
+Keywords: context, bloat, instructions, curse, boundaries, ACE, AGENTS.md, hierarchy, pink elephant, llms.txt, token, AEO, documentation, prompt, precision, model size, few-shot, anti-pattern, rubber duck
 Entry points: [[context-engineering]], [[ace-framework]], [[agentic-engine-optimization]]
 
 ## Specification & Agent Skills
@@ -28,7 +28,7 @@ Keywords: spec, specification, skill, trigger, browser, testing, fallback, provi
 Entry points: [[spec-driven-development]], [[agent-skills-pattern]], [[self-clarification-pattern]]
 
 ## Agentic Engineering Discipline
-Keywords: agentic engineering, vibe coding, discipline, oversight, autonomy, demo, trap, 70%, paradox, knowledge gap, atrophy
+Keywords: agentic engineering, vibe coding, discipline, oversight, autonomy, demo, trap, 70%, paradox, knowledge gap, atrophy, productivity paradox, METR, DORA, guardrails, hooks, CLAUDE.md, block, warn
 Entry points: [[agentic-engineering]], [[seventy-percent-problem]], [[autonomous-vs-oversight]]
 
 ## Human Cognitive Limits
@@ -38,3 +38,7 @@ Entry points: [[cognitive-load-of-parallel-agents]], [[ambient-anxiety-tax]], [[
 ## Web Quality Domain
 Keywords: web, vitals, LCP, INP, CLS, accessibility, WCAG, SEO, performance, budget, security, CSP, HTTPS, Lighthouse
 Entry points: [[core-web-vitals]], [[web-accessibility]], [[performance-budget]]
+
+## Agent Security
+Keywords: MCP, CVE, vulnerability, tool poisoning, rug pull, supply chain, injection, authentication, OAuth, guardrails, hooks, block, warn, secrets, PII, exfiltration
+Entry points: [[mcp-security]], [[guardrails-hierarchy]], [[tool-poisoning]]
