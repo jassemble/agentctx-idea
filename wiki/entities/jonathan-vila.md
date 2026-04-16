@@ -26,7 +26,7 @@ Developer advocate at Sonar, Java Champion, and co-founder of JBCNConf and DevBc
 
 - [[monolithic-vs-multi-agent-architecture]]
 - [[mcp-security]]
-- [[specification-driven-development]]
+- [[spec-driven-development]]
 - [[guardrails-hierarchy]]
 
 ## Sources

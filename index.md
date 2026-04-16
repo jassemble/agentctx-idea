@@ -19,7 +19,7 @@
 - [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails hierarchy (Vila, 2026-03-31)
 - [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns for debugging, refactoring, features + anti-patterns (Osmani, 2025-05-27)
 
-## Concepts (65)
+## Concepts (67)
 
 ### Agent Loop Fundamentals
 - [[continuous-coding-loop]] — Ralph Wiggum technique: stateless iteration + fresh context per task
@@ -147,5 +147,5 @@
 
 ## Overview & Synthesis
 
-- [[overview]] — Current state of the wiki (14 sources, 30 entities, 65 concepts)
+- [[overview]] — Current state of the wiki (14 sources, 30 entities, 67 concepts)
 - [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding, skill design pattern composition

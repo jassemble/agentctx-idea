@@ -157,3 +157,13 @@ Processed Vila's comprehensive multi-agent MCP architecture guide. Created: 1 so
 
 ## [2026-04-16] ingest | The Prompt Engineering Playbook for Programmers
 Processed Osmani's systematic prompt engineering playbook. Created: 1 source page. Concepts and entity updates covered in the Vila ingest above (both sources processed in one session). Wiki totals after both ingests: 14 sources, 30 entities, 65 concepts. New topic cluster: Agent Security (MCP vulnerabilities, tool poisoning, rug pull attacks). New cross-cutting themes: prompt engineering as operational layer, productivity paradox with quantitative evidence, guardrails hierarchy as enforcement model.
+
+## [2026-04-16] lint | Post-ingest health check (Vila + Osmani)
+Audited wiki state after the two-source batch ingest. Findings:
+- **[FIXED]** Count drift: index.md and overview.md declared 65 concepts, disk reality is 67 (cluster sub-counts already correct). Updated `## Concepts (65)` → `(67)` in index.md, `## Concept Pages (65)` → `(67)` in overview.md, plus inline mentions.
+- **[FIXED]** 2 broken wikilinks `[[specification-driven-development]]` (correct slug is `[[spec-driven-development]]`) — fixed in `wiki/entities/jonathan-vila.md` and `wiki/sources/best-practices-ai-agents-subagents-skills-mcp.md` (3 references total).
+- **[OK]** All wiki pages have YAML frontmatter.
+- **[OK]** All 67 concept pages have ≥2 inbound links (no orphans). Only `routing.md` shows as orphan, which is intentional (meta-file referenced from CLAUDE.md, not from wikilinks).
+- **[OK]** Agent Security cluster bidirectional linking verified: mcp-security has 12 inbound, tool-poisoning 7, rug-pull-attack 6.
+- **[OK]** Cluster sub-counts in index.md and overview.md both sum to 67.
+- **[OK]** Final disk-vs-declared sync: 14 sources / 30 entities / 67 concepts across all references.

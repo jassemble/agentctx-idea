@@ -59,7 +59,7 @@ The article also introduces AIUP (AI Unified Process) by Simon Martinelli and IR
 ## Concepts
 
 - [[monolithic-vs-multi-agent-architecture]] → `wiki/concepts/monolithic-vs-multi-agent-architecture.md`
-- [[specification-driven-development]] → `wiki/concepts/specification-driven-development.md`
+- [[spec-driven-development]] → `wiki/concepts/spec-driven-development.md`
 - [[mcp-security]] → `wiki/concepts/mcp-security.md`
 - [[tool-poisoning]] → `wiki/concepts/tool-poisoning.md`
 - [[rug-pull-attack]] → `wiki/concepts/rug-pull-attack.md`
@@ -77,7 +77,7 @@ The article also introduces AIUP (AI Unified Process) by Simon Martinelli and IR
 
 This is the first source in the wiki to provide quantitative evidence for the productivity paradox (METR RCT + Faros AI). It significantly strengthens [[seventy-percent-problem]] and [[knowledge-paradox]] claims with controlled study data rather than anecdotal evidence.
 
-The SDD YAML spec format extends the existing [[specification-driven-development]] concept with a concrete, implementable artifact. It shares philosophy with [[spec-writing-for-ai-agents]] but provides a more formalized structure (YAML with scope, forbidden_actions, tools, escalation, test_cases).
+The SDD YAML spec format extends the existing [[spec-driven-development]] concept with a concrete, implementable artifact. It shares philosophy with [[spec-writing-for-ai-agents]] but provides a more formalized structure (YAML with scope, forbidden_actions, tools, escalation, test_cases).
 
 The MCP security content is entirely new to the wiki. Five documented CVEs with CVSS scores, plus tool poisoning and rug pull attack patterns, represent a concrete threat model that didn't exist in prior sources. The guardrails hierarchy (CLAUDE.md → warn hooks → block hooks) is also new architecture.
 

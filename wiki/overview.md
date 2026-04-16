@@ -13,7 +13,7 @@ tags:
 
 ## State
 
-The wiki has 14 sources ingested — ten articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, the terminology debate around agentic engineering, MCP security, guardrails architecture, and prompt engineering patterns. 30 entity pages, 65 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, the 70% problem, MCP security vulnerabilities, and prompt engineering anti-patterns.
+The wiki has 14 sources ingested — ten articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, the terminology debate around agentic engineering, MCP security, guardrails architecture, and prompt engineering patterns. 30 entity pages, 67 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, the 70% problem, MCP security vulnerabilities, and prompt engineering anti-patterns.
 
 ## Active Topics
 
@@ -76,7 +76,7 @@ The wiki has 14 sources ingested — ten articles, two GitHub repositories, and 
 - [[opencode-ai]] — Open-source AI coding agent with LSP integration
 - [[sailpoint]] — Identity security company; 39% of companies reported AI agents accessing unauthorized systems
 
-## Concept Pages (65)
+## Concept Pages (67)
 
 - [[continuous-coding-loop]] — Core loop architecture
 - [[agents-md-pattern]] — Persistent context files
