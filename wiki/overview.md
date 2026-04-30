@@ -1,7 +1,7 @@
 ---
 title: "Wiki Overview"
 created: 2026-04-15
-updated: 2026-04-16
+updated: 2026-04-29
 tags:
   - "meta"
   - "overview"
@@ -9,17 +9,17 @@ tags:
 
 # Wiki Overview
 
-*Last updated: 2026-04-16*
+*Last updated: 2026-04-29*
 
 ## State
 
-The wiki has 14 sources ingested — ten articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, the terminology debate around agentic engineering, MCP security, guardrails architecture, and prompt engineering patterns. 30 entity pages, 67 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, the 70% problem, MCP security vulnerabilities, and prompt engineering anti-patterns.
+The wiki has 15 sources ingested — eleven articles, two GitHub repositories, and supporting research — covering autonomous coding agent architectures, multi-agent orchestration, human cognitive factors, documentation optimization for AI, AGENTS.md best practices, spec-driven development, agent skill design patterns, the terminology debate around agentic engineering, MCP security, guardrails architecture, prompt engineering patterns, and harness engineering. 30 entity pages, 69 concept pages. Key themes: loop design, memory persistence, specification quality, autonomy/oversight tension, context engineering, human cognitive limits, agent skills (format + content design patterns), AEO, the 70% problem, MCP security vulnerabilities, prompt engineering anti-patterns, harness engineering, and model-harness co-evolution.
 
 ## Active Topics
 
 1. **Agent Loop Fundamentals** — Ralph Wiggum loops, AGENTS.md persistence, QA validation, memory channels, risk management, machine-verifiable criteria, task decomposition (9 concepts)
 2. **Multi-Agent Orchestration** — Planner-worker model, subagents, agent teams, orchestration tiers, factory model, quality gates, verification bottleneck, conductor-to-orchestrator shift, monolithic vs. multi-agent architecture, context isolation, LSP for agents (12 concepts)
-3. **Context Engineering & Documentation** — Context management, bloat mitigation, curse of instructions, ACE framework, AGENTS.md hierarchy, pink elephant problem, llms.txt, token economics, AEO, prompt precision vs. model size, prompt patterns, prompt anti-patterns, few-shot prompting, rubber duck debugging (15 concepts)
+3. **Context Engineering & Documentation** — Context management, bloat mitigation, curse of instructions, ACE framework, AGENTS.md hierarchy, pink elephant problem, llms.txt, token economics, AEO, prompt precision vs. model size, prompt patterns, prompt anti-patterns, few-shot prompting, rubber duck debugging, harness engineering, model-harness co-evolution (17 concepts)
 4. **Specification & Agent Skills** — Spec-driven development, portable agent skills, self-clarification, browser testing, LLM fallback, config patterns, 5 skill design patterns (11 concepts)
 5. **Agentic Engineering Discipline** — Agentic engineering vs. vibe coding, knowledge paradox, 70% problem, demo-quality trap, skill atrophy, autonomy/oversight tension, productivity paradox evidence, guardrails hierarchy (9 concepts)
 6. **Human Cognitive Limits** — Cognitive load of parallel agents, ambient anxiety tax, comprehension debt (3 concepts)
@@ -42,6 +42,7 @@ The wiki has 14 sources ingested — ten articles, two GitHub repositories, and 
 12. [[5-agent-skill-design-patterns]] — ⭐ Five content design patterns for SKILL.md (Saboo & Nigam, 2026-03-17)
 13. [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails (Vila, 2026-03-31)
 14. [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns + anti-patterns for coding (Osmani, 2025-05-27)
+15. [[agent-harness-engineering]] — Harness engineering: environment > model, model-harness co-evolution (Osmani, 2026-04-19)
 
 ## Entity Pages (30)
 
@@ -76,7 +77,7 @@ The wiki has 14 sources ingested — ten articles, two GitHub repositories, and 
 - [[opencode-ai]] — Open-source AI coding agent with LSP integration
 - [[sailpoint]] — Identity security company; 39% of companies reported AI agents accessing unauthorized systems
 
-## Concept Pages (67)
+## Concept Pages (69)
 
 - [[continuous-coding-loop]] — Core loop architecture
 - [[agents-md-pattern]] — Persistent context files
@@ -145,8 +146,10 @@ The wiki has 14 sources ingested — ten articles, two GitHub repositories, and 
 - [[prompt-anti-patterns]] — Seven common prompt failures with symptoms and fixes
 - [[few-shot-prompting]] — Providing input/output examples to reduce ambiguity
 - [[rubber-duck-debugging-ai]] — Explaining code to AI as debugging technique
+- [[harness-engineering]] — Discipline of designing agent scaffolding (Coding Agent = Model + Harness)
+- [[model-harness-co-evolution]] — Models and harnesses co-evolve during post-training
 
-## Source Pages (14)
+## Source Pages (15)
 
 - [[the-70-percent-problem]] — Osmani's field guide to the 70% problem and knowledge paradox (2024-12-05)
 - [[agentic-engineering]] — Proposes "agentic engineering" terminology (2026-02-04)
@@ -162,6 +165,7 @@ The wiki has 14 sources ingested — ten articles, two GitHub repositories, and 
 - [[5-agent-skill-design-patterns]] — ⭐ Five SKILL.md content design patterns (2026-03-17)
 - [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails (Vila, 2026-03-31)
 - [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns + anti-patterns (Osmani, 2025-05-27)
+- [[agent-harness-engineering]] — Harness engineering: environment > model, co-evolution (Osmani, 2026-04-19)
 
 ## Contradictions Flagged
 
@@ -187,3 +191,6 @@ The wiki has 14 sources ingested — ten articles, two GitHub repositories, and 
 - Will MCP security CVEs slow adoption of the multi-agent architecture, or will guardrails/hooks be sufficient?
 - How does prompt precision vs. model size trade off for creative/exploratory tasks vs. well-specified tasks?
 - Can the guardrails hierarchy (CLAUDE.md → warn → block) generalize beyond Claude Code to other agent frameworks?
+- Does the "harness > model" claim hold for fundamentally novel tasks, or only well-characterized coding tasks?
+- How tightly coupled are models to their harnesses after co-evolution? Can harness techniques transfer across platforms?
+- When does the ratchet mechanism plateau — is there a limit to how many encoded rules a harness can enforce?

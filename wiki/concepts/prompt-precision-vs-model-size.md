@@ -2,7 +2,7 @@
 title: "Prompt Precision vs. Model Size"
 category: theory
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-04-29
 tags:
   - "prompt-engineering"
   - "model-selection"
@@ -34,6 +34,7 @@ The principle connects to [[prompt-engineering-patterns]] and the anti-pattern o
 
 - Model size does matter for complex reasoning tasks — precision can't fully compensate for capability gaps
 - The principle applies most strongly to well-understood tasks with clear requirements; creative/exploratory tasks may benefit from less constraining prompts
+- [[agent-harness-engineering]] makes a stronger claim: the entire *environment* (harness) dominates the model, not just prompt precision. Terminal Bench data shows identical models scoring Top 30 vs. Top 5 depending on harness. This extends the principle from "precise prompts help" to "the whole scaffolding matters more than the model"
 
 ## Related Concepts
 
@@ -42,7 +43,9 @@ The principle connects to [[prompt-engineering-patterns]] and the anti-pattern o
 - [[prompt-anti-patterns]] — the failure modes from imprecise prompts
 - [[curse-of-instructions]] — more instructions ≠ better behavior (but *precise* instructions do)
 - [[agentic-engine-optimization]] — optimizing documentation for AI consumers
+- [[harness-engineering]] — extends the principle: the entire harness dominates, not just prompts
 
 ## Sources
 
 - [[best-practices-ai-agents-subagents-skills-mcp]] — introduces the principle with comparison table
+- [[agent-harness-engineering]] — extends to the full harness with Terminal Bench evidence

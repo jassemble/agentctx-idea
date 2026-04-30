@@ -158,6 +158,9 @@ Processed Vila's comprehensive multi-agent MCP architecture guide. Created: 1 so
 ## [2026-04-16] ingest | The Prompt Engineering Playbook for Programmers
 Processed Osmani's systematic prompt engineering playbook. Created: 1 source page. Concepts and entity updates covered in the Vila ingest above (both sources processed in one session). Wiki totals after both ingests: 14 sources, 30 entities, 65 concepts. New topic cluster: Agent Security (MCP vulnerabilities, tool poisoning, rug pull attacks). New cross-cutting themes: prompt engineering as operational layer, productivity paradox with quantitative evidence, guardrails hierarchy as enforcement model.
 
+## [2026-04-29] ingest | Agent Harness Engineering
+Processed Osmani's article on harness engineering (2026-04-19). Created: 1 source page (agent-harness-engineering.md), 2 new concept pages (harness-engineering, model-harness-co-evolution). Updated: 5 existing concept pages (compound-learning with ratchet mechanism, prompt-precision-vs-model-size with Terminal Bench evidence, guardrails-hierarchy with harness framing, context-engineering with harness umbrella, agents-md-pattern backlink). Updated: 1 entity page (addy-osmani with timeline + sources). Updated: overview.md (15 sources, 69 concepts), index.md, routing.md (harness keywords), synthesis.md (new "Harness Engineering: The Unifying Frame" section), log.md. Key new thesis: the harness (environment) dominates the model; models and harnesses co-evolve during post-training.
+
 ## [2026-04-16] lint | Post-ingest health check (Vila + Osmani)
 Audited wiki state after the two-source batch ingest. Findings:
 - **[FIXED]** Count drift: index.md and overview.md declared 65 concepts, disk reality is 67 (cluster sub-counts already correct). Updated `## Concepts (65)` → `(67)` in index.md, `## Concept Pages (65)` → `(67)` in overview.md, plus inline mentions.

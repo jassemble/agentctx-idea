@@ -1,7 +1,7 @@
 ---
 title: "Query Routing"
 created: 2026-04-15
-updated: 2026-04-16
+updated: 2026-04-29
 tags:
   - "meta"
   - "routing"
@@ -20,8 +20,8 @@ Keywords: planner, worker, subagent, swarm, team, orchestration, factory, pipeli
 Entry points: [[planner-worker-model]], [[factory-model]], [[orchestration-tiers]]
 
 ## Context Engineering & Documentation
-Keywords: context, bloat, instructions, curse, boundaries, ACE, AGENTS.md, hierarchy, pink elephant, llms.txt, token, AEO, documentation, prompt, precision, model size, few-shot, anti-pattern, rubber duck
-Entry points: [[context-engineering]], [[ace-framework]], [[agentic-engine-optimization]]
+Keywords: context, bloat, instructions, curse, boundaries, ACE, AGENTS.md, hierarchy, pink elephant, llms.txt, token, AEO, documentation, prompt, precision, model size, few-shot, anti-pattern, rubber duck, harness, harness engineering, co-evolution, scaffold, Terminal Bench, compiler, dynamic assembly
+Entry points: [[context-engineering]], [[ace-framework]], [[agentic-engine-optimization]], [[harness-engineering]]
 
 ## Specification & Agent Skills
 Keywords: spec, specification, skill, trigger, browser, testing, fallback, provider, config, PRD, clarification, domain expertise, tool wrapper, generator, reviewer, inversion, pipeline, design pattern, ADK, composition, content design

@@ -1,16 +1,16 @@
 ---
 title: "Evolutionary Synthesis"
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-04-29
 tags:
   - "synthesis"
 ---
 
 # Synthesis
 
-*Last updated: 2026-04-15*
+*Last updated: 2026-04-29*
 
-> _This page evolves as the wiki grows. Currently seeded from twelve ingests._
+> _This page evolves as the wiki grows. Currently seeded from fifteen ingests._
 
 ## Core Patterns from the AI Agent Landscape
 
@@ -117,6 +117,18 @@ This completes a three-layer context architecture:
 2. **Documentation level** — llms.txt + skill.md (discoverability and capabilities, per [[agentic-engine-optimization]])
 3. **Session level** — Focused context per agent/teammate (per [[context-engineering]] and [[agent-teams]])
 
+## Harness Engineering: The Unifying Frame
+
+[[agent-harness-engineering]] (Osmani, 2026-04-19) provides the missing umbrella concept for much of what the wiki already tracks. The equation **Coding Agent = AI Model(s) + Harness** reframes context engineering, guardrails, compound learning, AGENTS.md patterns, and sandboxing as components of a single coherent architecture — the harness. This is significant because it shifts the optimization target: instead of asking "which model is best?", the productive question becomes "how good is the harness?"
+
+The empirical backing is striking: Terminal Bench data shows identical models scoring Top 30 in one harness and Top 5 in another. This is a stronger claim than [[prompt-precision-vs-model-size]] — it's not just that precise prompts help, but that the *entire environment* dominates the model.
+
+The **model-harness co-evolution** insight is new and has deep implications. Models are post-trained alongside their harnesses, creating a feedback loop: the harness shapes what the model gets good at, and the model's emerging capabilities enable more sophisticated harness designs. This partly explains the [[ace-framework]] finding (dynamic context outperforms static by 12.3%) — models may have been trained to expect dynamic context patterns.
+
+The **"skill issue" reframe** — every failure is a configuration problem, not a model limitation — is a sharper articulation of [[compound-learning]]. Where compound learning is a philosophy ("record what you learn"), the skill issue reframe is a mechanism ("encode every failure into prompts, hooks, or tools"). The ratchet only moves forward.
+
+The future direction — harnesses evolving from static config toward compiler-like dynamic assembly — connects to the progressive disclosure pattern already identified in this synthesis. The harness-as-compiler would assemble tools and context just-in-time per task, which is the logical endpoint of [[agentic-engine-optimization]], [[agents-md-hierarchy]], and the [[skill-pattern-tool-wrapper]] pattern.
+
 ## Open Questions for Future Sources
 
 - How does the AGENTS.md hierarchy proposal perform empirically vs. monolithic files?
@@ -126,3 +138,6 @@ This completes a three-layer context architecture:
 - What does effective context engineering look like for long-running autonomous agents?
 - How do orchestration patterns apply to non-coding domains (research, legal, creative)?
 - What is the long-term trajectory of the verification bottleneck?
+- Does the "harness > model" claim hold for fundamentally novel tasks, or only well-characterized coding tasks?
+- How tightly coupled are models to their harnesses after co-evolution? Can harness techniques transfer across platforms?
+- When does the ratchet mechanism plateau — is there a limit to how many encoded rules a harness can effectively enforce?

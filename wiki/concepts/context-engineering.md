@@ -56,3 +56,4 @@ The [[curse-of-instructions]] is the primary motivation: as more instructions or
 - [[agentic-engine-optimization]] — AEO as context engineering for documentation
 - [[context-isolation]] — context engineering at the architecture level (subagent isolation)
 - [[prompt-engineering-patterns]] — the operational techniques for crafting effective context
+- [[agent-harness-engineering]] — context management as a core harness component; harness engineering as the umbrella discipline

@@ -48,7 +48,9 @@ DLP on inputs, not just outputs: PII that enters the model may end up in logs, e
 - [[mcp-security]] — security threats that guardrails defend against
 - [[risk-management]] — broader safeguards for autonomous agents
 - [[quality-gates]] — verification checkpoints in the development pipeline
+- [[harness-engineering]] — guardrails as the enforcement layer of the harness
 
 ## Sources
 
 - [[best-practices-ai-agents-subagents-skills-mcp]] — primary source, defines the hierarchy and documents the $30K incident
+- [[agent-harness-engineering]] — hooks & enforcement as a core harness component

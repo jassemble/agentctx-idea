@@ -1,6 +1,6 @@
 # Wiki Index
 
-*Last updated: 2026-04-16*
+*Last updated: 2026-04-29*
 
 ## Sources
 
@@ -18,8 +18,9 @@
 - [[5-agent-skill-design-patterns]] — ⭐ Five SKILL.md content design patterns (Saboo & Nigam, 2026-03-17)
 - [[best-practices-ai-agents-subagents-skills-mcp]] — Multi-agent MCP architecture, SDD, MCP security, guardrails hierarchy (Vila, 2026-03-31)
 - [[prompt-engineering-playbook-for-programmers]] — Systematic prompt patterns for debugging, refactoring, features + anti-patterns (Osmani, 2025-05-27)
+- [[agent-harness-engineering]] — Harness engineering: environment > model, model-harness co-evolution, Terminal Bench evidence (Osmani, 2026-04-19)
 
-## Concepts (67)
+## Concepts (69)
 
 ### Agent Loop Fundamentals
 - [[continuous-coding-loop]] — Ralph Wiggum technique: stateless iteration + fresh context per task
@@ -62,6 +63,8 @@
 - [[prompt-anti-patterns]] — Seven common prompt failures with identifiable symptoms and fixes
 - [[few-shot-prompting]] — Providing input/output examples to reduce ambiguity and guide model responses
 - [[rubber-duck-debugging-ai]] — Explaining code to AI as debugging technique; the duck talks back
+- [[harness-engineering]] — Agent scaffolding as the dominant factor: Coding Agent = Model + Harness
+- [[model-harness-co-evolution]] — Models and harnesses co-evolve during post-training, explaining platform divergence
 
 ### Specification & Agent Skills
 - [[spec-driven-development]] — Four-phase gated workflow: Specify -> Plan -> Tasks -> Implement
@@ -147,5 +150,5 @@
 
 ## Overview & Synthesis
 
-- [[overview]] — Current state of the wiki (14 sources, 30 entities, 67 concepts)
-- [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding, skill design pattern composition
+- [[overview]] — Current state of the wiki (15 sources, 30 entities, 69 concepts)
+- [[synthesis]] — Evolving thesis: compound learning, context engineering, human cognitive limits, AEO, agentic engineering vs. vibe coding, skill design pattern composition, harness engineering as unifying frame
